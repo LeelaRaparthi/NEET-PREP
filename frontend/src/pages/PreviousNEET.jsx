@@ -24,7 +24,8 @@ export default function PreviousNEET() {
       <div className="container">
         <h1 className="page-title">Previous NEET Questions</h1>
         <p className="page-subtitle">
-          Filter by year, subject, and difficulty. Sample questions for demo.
+          Previous-year style questions from 2000–2026 (AIPMT / NEET). Filter by year, subject,
+          and difficulty.
         </p>
 
         <div className="card" style={{ marginBottom: "1.25rem" }}>

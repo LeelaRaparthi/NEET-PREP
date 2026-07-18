@@ -7,6 +7,7 @@
 
 import { EXPANDED_QUESTIONS } from "./questionsExpanded";
 import { NEET_HARD_BANK } from "./neetHardBank";
+import { PREVIOUS_NEET_BANK } from "./previousNeetBank";
 import { normalizeClassId } from "./subjects";
 import {
   QUESTIONS_PER_TOPIC,
@@ -39,13 +40,16 @@ function remapQuestion(q) {
   return { ...q, classId, chapterId };
 }
 
-/** Drop duplicate curated questions (same normalized stem text). */
+/** Drop duplicate curated questions. Previous-year items keep year in the key. */
 function dedupeByText(list) {
   const seen = new Set();
   const out = [];
   for (const q of list) {
-    const key = normalizeQuestionKey(q.text);
-    if (!key || seen.has(key)) continue;
+    const base = normalizeQuestionKey(q.text);
+    if (!base) continue;
+    const key =
+      q.category === "previous_neet" && q.year != null ? `${q.year}::${base}` : base;
+    if (seen.has(key)) continue;
     seen.add(key);
     out.push(q);
   }
@@ -546,7 +550,9 @@ const CORE_QUESTIONS = [
 
 /** Full curated bank (legacy chemistry ids remapped; duplicates removed) */
 export const QUESTIONS = dedupeByText(
-  [...CORE_QUESTIONS, ...EXPANDED_QUESTIONS, ...NEET_HARD_BANK].map(remapQuestion)
+  [...CORE_QUESTIONS, ...EXPANDED_QUESTIONS, ...NEET_HARD_BANK, ...PREVIOUS_NEET_BANK].map(
+    remapQuestion
+  )
 );
 
 export { QUESTIONS_PER_TOPIC };
@@ -726,7 +732,11 @@ export function getQuestionById(id) {
 }
 
 export function getPreviousYears() {
-  const years = new Set(QUESTIONS.filter((q) => q.year).map((q) => q.year));
+  const years = new Set(
+    QUESTIONS.filter((q) => q.category === "previous_neet" && q.year).map((q) => q.year)
+  );
+  // Always expose full NEET/AIPMT range in the UI
+  for (let y = 2000; y <= 2026; y++) years.add(y);
   return [...years].sort((a, b) => b - a);
 }
 
