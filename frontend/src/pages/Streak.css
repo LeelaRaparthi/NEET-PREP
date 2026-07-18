@@ -1,0 +1,68 @@
+.streak-hero {
+  text-align: center;
+  margin-bottom: 1.75rem;
+  background: linear-gradient(135deg, rgba(224, 122, 61, 0.12), rgba(13, 115, 119, 0.1));
+}
+
+.streak-current {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--color-accent);
+  margin-bottom: 0.35rem;
+}
+
+.streak-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.5rem;
+}
+
+.streak-day {
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 0.65rem 0.35rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  align-items: center;
+}
+
+.streak-day.active {
+  background: rgba(45, 138, 92, 0.12);
+  border-color: var(--color-success);
+}
+
+.streak-day.today {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 2px rgba(224, 122, 61, 0.2);
+}
+
+.day-label {
+  font-size: 0.7rem;
+  color: var(--color-ink-muted);
+  font-weight: 600;
+}
+
+.day-num {
+  font-weight: 700;
+  font-family: var(--font-display);
+}
+
+.day-status {
+  font-size: 0.85rem;
+  color: var(--color-ink-muted);
+}
+
+.streak-day.active .day-status {
+  color: var(--color-success);
+  font-weight: 700;
+}
+
+@media (max-width: 560px) {
+  .streak-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

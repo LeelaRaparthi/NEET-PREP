@@ -1,0 +1,103 @@
+/**
+ * Badge definitions for NEET Master.
+ * unlock dates / earned status live in UserProgressContext.
+ */
+
+export const BADGES = [
+  {
+    id: "first-step",
+    name: "First Step",
+    icon: "🎯",
+    description: "Complete your first quiz.",
+    requirement: "Complete 1 quiz",
+    check: (stats) => stats.quizzesCompleted >= 1,
+  },
+  {
+    id: "quiz-starter",
+    name: "Quiz Starter",
+    icon: "📝",
+    description: "Complete 5 quizzes.",
+    requirement: "Complete 5 quizzes",
+    check: (stats) => stats.quizzesCompleted >= 5,
+  },
+  {
+    id: "seven-day-warrior",
+    name: "7-Day Warrior",
+    icon: "⚔️",
+    description: "Maintain a 7-day streak.",
+    requirement: "7-day streak",
+    check: (stats) => stats.longestStreak >= 7 || stats.currentStreak >= 7,
+  },
+  {
+    id: "thirty-day-champion",
+    name: "30-Day Champion",
+    icon: "🏆",
+    description: "Maintain a 30-day streak.",
+    requirement: "30-day streak",
+    check: (stats) => stats.longestStreak >= 30 || stats.currentStreak >= 30,
+  },
+  {
+    id: "ncert-explorer",
+    name: "NCERT Explorer",
+    icon: "📘",
+    description: "Complete 100 NCERT-based questions.",
+    requirement: "100 NCERT questions",
+    check: (stats) => stats.ncertSolved >= 100,
+  },
+  {
+    id: "ncert-master",
+    name: "NCERT Master",
+    icon: "📗",
+    description: "Complete 500 NCERT-based questions.",
+    requirement: "500 NCERT questions",
+    check: (stats) => stats.ncertSolved >= 500,
+  },
+  {
+    id: "accuracy-expert",
+    name: "Accuracy Expert",
+    icon: "🎯",
+    description: "Achieve 90% accuracy in a quiz.",
+    requirement: "90%+ in a quiz",
+    check: (stats) => stats.bestAccuracy >= 90,
+  },
+  {
+    id: "biology-champion",
+    name: "Biology Champion",
+    icon: "🧬",
+    description: "Complete all Biology chapters.",
+    requirement: "All Biology chapters",
+    check: (stats) => stats.biologyComplete === true,
+  },
+  {
+    id: "chemistry-champion",
+    name: "Chemistry Champion",
+    icon: "⚗️",
+    description: "Complete all Chemistry chapters.",
+    requirement: "All Chemistry chapters",
+    check: (stats) => stats.chemistryComplete === true,
+  },
+  {
+    id: "physics-champion",
+    name: "Physics Champion",
+    icon: "⚛️",
+    description: "Complete all Physics chapters.",
+    requirement: "All Physics chapters",
+    check: (stats) => stats.physicsComplete === true,
+  },
+  {
+    id: "neet-fighter",
+    name: "NEET Fighter",
+    icon: "💪",
+    description: "Solve 1,000 questions.",
+    requirement: "1,000 questions",
+    check: (stats) => stats.questionsSolved >= 1000,
+  },
+  {
+    id: "question-master",
+    name: "Question Master",
+    icon: "👑",
+    description: "Solve 5,000 questions.",
+    requirement: "5,000 questions",
+    check: (stats) => stats.questionsSolved >= 5000,
+  },
+];

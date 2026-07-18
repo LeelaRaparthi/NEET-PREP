@@ -1,0 +1,67 @@
+.subjects-page-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.15rem;
+  margin-bottom: 2.5rem;
+}
+
+.subject-hero-card {
+  display: block;
+  border-radius: var(--radius-lg);
+  padding: 1.75rem 1.5rem;
+  color: #fff;
+  min-height: 180px;
+}
+
+.subject-hero-card h2 {
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.subject-hero-card p {
+  opacity: 0.92;
+  margin-bottom: 1.25rem;
+}
+
+.subject-cta {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.subject-hero-card.biology {
+  background: linear-gradient(145deg, #146b40, #2d8a5c);
+}
+.subject-hero-card.chemistry {
+  background: linear-gradient(145deg, #a04e14, #d4782e);
+}
+.subject-hero-card.physics {
+  background: linear-gradient(145deg, #144f75, #2a7ab0);
+}
+
+.quick-links h2 {
+  margin-bottom: 1rem;
+  font-size: 1.25rem;
+}
+
+.quick-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.quick-grid h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.35rem;
+}
+
+.quick-grid p {
+  color: var(--color-ink-muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 800px) {
+  .subjects-page-grid,
+  .quick-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,31 @@
+.footer {
+  border-top: 1px solid var(--color-border);
+  background: #e4eeeb;
+  padding: 2rem 0;
+  margin-top: auto;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  align-items: flex-end;
+}
+
+.footer-brand {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: var(--color-brand-dark);
+  display: block;
+  margin-bottom: 0.35rem;
+}
+
+.footer p {
+  color: var(--color-ink-muted);
+  font-size: 0.9rem;
+}
+
+.footer-copy {
+  font-size: 0.85rem !important;
+}
