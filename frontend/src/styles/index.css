@@ -12,6 +12,7 @@
 
 html {
   scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
@@ -20,7 +21,9 @@ body {
   background: var(--color-bg);
   line-height: 1.55;
   min-height: 100vh;
+  min-height: 100dvh;
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
 }
 
 #root {
@@ -57,7 +60,7 @@ ul, ol {
 
 input, select, textarea {
   font-family: inherit;
-  font-size: 1rem;
+  font-size: 1rem; /* 16px avoids iOS zoom on focus */
 }
 
 /* Utilities */

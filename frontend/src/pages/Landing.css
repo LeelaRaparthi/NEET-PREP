@@ -153,6 +153,20 @@
 }
 
 @media (max-width: 800px) {
+  .hero {
+    min-height: auto;
+    padding: 2.5rem 0 3rem;
+  }
+
+  .hero-ctas {
+    flex-direction: column;
+  }
+
+  .hero-ctas .btn {
+    width: 100%;
+    min-height: 48px;
+  }
+
   .features-grid,
   .teaser-grid {
     grid-template-columns: 1fr;

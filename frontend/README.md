@@ -14,6 +14,8 @@ npm run dev
 
 2. Open the URL Vite prints (usually http://localhost:5173).
 
+For GitHub + Vercel deployment steps, see the root `README.md`.
+
 ## How to test (beginner checklist)
 
 ### 1. Landing page
