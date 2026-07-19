@@ -29,3 +29,5 @@ Thumbs.db
 
 # Local share / zip copies (optional)
 *.zip
+
+.vercel

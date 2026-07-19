@@ -437,7 +437,7 @@ function stemToQuestion(row, idx) {
     options,
     correctIndex,
     explanation,
-    topicExplanation: explanation + " Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    topicExplanation: explanation,
     subjectId,
     classId,
     chapterId,
@@ -445,7 +445,7 @@ function stemToQuestion(row, idx) {
     difficulty: idx % 5 === 0 ? "Medium" : "Hard",
     category: isNeet ? "previous_neet" : "practice",
     year: isNeet ? (year || [2019, 2020, 2021, 2022, 2023, 2024][idx % 6]) : null,
-    concept: `High-yield NEET concept in ${chapterId.replace(/-/g, " ")}.`,
+    concept: `Key concept in ${chapterId.replace(/-/g, " ")}.`,
   };
 }
 

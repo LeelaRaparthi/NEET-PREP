@@ -14,7 +14,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 3,
     "explanation": "Mitochondrial DNA is maternal in most animals; mature RBCs lack mitochondria, but 'always paternal' is wrong.",
-    "topicExplanation": "Mitochondrial DNA is maternal in most animals; mature RBCs lack mitochondria, but 'always paternal' is wrong. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Mitochondrial DNA is maternal in most animals; mature RBCs lack mitochondria, but 'always paternal' is wrong.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "cell-unit",
@@ -22,7 +22,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in cell unit."
+    "concept": "Key concept in cell unit."
   },
   {
     "id": "h2",
@@ -35,7 +35,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "Many membrane proteins can move; they are not permanently fixed.",
-    "topicExplanation": "Many membrane proteins can move; they are not permanently fixed. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Many membrane proteins can move; they are not permanently fixed.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "cell-unit",
@@ -43,7 +43,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in cell unit."
+    "concept": "Key concept in cell unit."
   },
   {
     "id": "h3",
@@ -56,7 +56,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Mesosomes increase membrane surface for respiration and may aid DNA segregation.",
-    "topicExplanation": "Mesosomes increase membrane surface for respiration and may aid DNA segregation. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Mesosomes increase membrane surface for respiration and may aid DNA segregation.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "cell-unit",
@@ -64,7 +64,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in cell unit."
+    "concept": "Key concept in cell unit."
   },
   {
     "id": "h4",
@@ -77,7 +77,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Michaelis constant Km = [S] at half Vmax.",
-    "topicExplanation": "Michaelis constant Km = [S] at half Vmax. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Michaelis constant Km = [S] at half Vmax.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "biomolecules",
@@ -85,7 +85,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in biomolecules."
+    "concept": "Key concept in biomolecules."
   },
   {
     "id": "h5",
@@ -98,7 +98,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Competitive inhibitors raise apparent Km; Vmax can still be reached with excess substrate.",
-    "topicExplanation": "Competitive inhibitors raise apparent Km; Vmax can still be reached with excess substrate. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Competitive inhibitors raise apparent Km; Vmax can still be reached with excess substrate.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "biomolecules",
@@ -106,7 +106,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in biomolecules."
+    "concept": "Key concept in biomolecules."
   },
   {
     "id": "h6",
@@ -119,7 +119,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Collagen is the most abundant protein in the animal world.",
-    "topicExplanation": "Collagen is the most abundant protein in the animal world. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Collagen is the most abundant protein in the animal world.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "biomolecules",
@@ -127,7 +127,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in biomolecules."
+    "concept": "Key concept in biomolecules."
   },
   {
     "id": "h7",
@@ -140,7 +140,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 3,
     "explanation": "Chiasmata become visible in diplotene as synaptonemal complex dissolves.",
-    "topicExplanation": "Chiasmata become visible in diplotene as synaptonemal complex dissolves. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Chiasmata become visible in diplotene as synaptonemal complex dissolves.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "cell-cycle",
@@ -148,7 +148,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in cell cycle."
+    "concept": "Key concept in cell cycle."
   },
   {
     "id": "h8",
@@ -161,7 +161,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Metaphase plate alignment is a metaphase feature.",
-    "topicExplanation": "Metaphase plate alignment is a metaphase feature. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Metaphase plate alignment is a metaphase feature.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "cell-cycle",
@@ -169,7 +169,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in cell cycle."
+    "concept": "Key concept in cell cycle."
   },
   {
     "id": "h9",
@@ -182,7 +182,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "6 CO₂ → glucose needs 18 ATP and 12 NADPH in Calvin cycle.",
-    "topicExplanation": "6 CO₂ → glucose needs 18 ATP and 12 NADPH in Calvin cycle. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "6 CO₂ → glucose needs 18 ATP and 12 NADPH in Calvin cycle.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "photosynthesis",
@@ -190,7 +190,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in photosynthesis."
+    "concept": "Key concept in photosynthesis."
   },
   {
     "id": "h10",
@@ -203,7 +203,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "C4 plants show Kranz anatomy (bundle sheath + mesophyll).",
-    "topicExplanation": "C4 plants show Kranz anatomy (bundle sheath + mesophyll). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "C4 plants show Kranz anatomy (bundle sheath + mesophyll).",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "photosynthesis",
@@ -211,7 +211,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in photosynthesis."
+    "concept": "Key concept in photosynthesis."
   },
   {
     "id": "h11",
@@ -224,7 +224,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Photorespiration pathway spans chloroplast, peroxisome and mitochondrion.",
-    "topicExplanation": "Photorespiration pathway spans chloroplast, peroxisome and mitochondrion. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Photorespiration pathway spans chloroplast, peroxisome and mitochondrion.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "photosynthesis",
@@ -232,7 +232,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in photosynthesis."
+    "concept": "Key concept in photosynthesis."
   },
   {
     "id": "h12",
@@ -245,7 +245,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Glycolysis net 2 ATP; fermentation does not add mitochondrial ATP.",
-    "topicExplanation": "Glycolysis net 2 ATP; fermentation does not add mitochondrial ATP. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Glycolysis net 2 ATP; fermentation does not add mitochondrial ATP.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "respiration-plants",
@@ -253,7 +253,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in respiration plants."
+    "concept": "Key concept in respiration plants."
   },
   {
     "id": "h13",
@@ -266,7 +266,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "RQ = CO₂/O₂ ≈ 1 for carbohydrates.",
-    "topicExplanation": "RQ = CO₂/O₂ ≈ 1 for carbohydrates. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "RQ = CO₂/O₂ ≈ 1 for carbohydrates.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "respiration-plants",
@@ -274,7 +274,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in respiration plants."
+    "concept": "Key concept in respiration plants."
   },
   {
     "id": "h14",
@@ -287,7 +287,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Gibberellins induce bolting in rosette plants.",
-    "topicExplanation": "Gibberellins induce bolting in rosette plants. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Gibberellins induce bolting in rosette plants.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "plant-growth",
@@ -295,7 +295,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in plant growth."
+    "concept": "Key concept in plant growth."
   },
   {
     "id": "h15",
@@ -308,7 +308,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "ABA causes stomatal closure during drought.",
-    "topicExplanation": "ABA causes stomatal closure during drought. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "ABA causes stomatal closure during drought.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "plant-growth",
@@ -316,7 +316,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in plant growth."
+    "concept": "Key concept in plant growth."
   },
   {
     "id": "h16",
@@ -329,7 +329,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Intrinsic factor (stomach) is needed for B12 absorption in ileum.",
-    "topicExplanation": "Intrinsic factor (stomach) is needed for B12 absorption in ileum. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Intrinsic factor (stomach) is needed for B12 absorption in ileum.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "digestion-absorption",
@@ -337,7 +337,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in digestion absorption."
+    "concept": "Key concept in digestion absorption."
   },
   {
     "id": "h17",
@@ -350,7 +350,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Enterokinase activates trypsinogen → trypsin.",
-    "topicExplanation": "Enterokinase activates trypsinogen → trypsin. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Enterokinase activates trypsinogen → trypsin.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "digestion-absorption",
@@ -358,7 +358,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in digestion absorption."
+    "concept": "Key concept in digestion absorption."
   },
   {
     "id": "h18",
@@ -371,7 +371,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "~70% CO₂ as HCO₃⁻ in plasma.",
-    "topicExplanation": "~70% CO₂ as HCO₃⁻ in plasma. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "~70% CO₂ as HCO₃⁻ in plasma.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "breathing",
@@ -379,7 +379,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in breathing."
+    "concept": "Key concept in breathing."
   },
   {
     "id": "h19",
@@ -392,7 +392,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Alveolar PO₂ is highest in respiratory pathway for O₂.",
-    "topicExplanation": "Alveolar PO₂ is highest in respiratory pathway for O₂. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Alveolar PO₂ is highest in respiratory pathway for O₂.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "breathing",
@@ -400,7 +400,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in breathing."
+    "concept": "Key concept in breathing."
   },
   {
     "id": "h20",
@@ -413,7 +413,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Bundle of His is specialised cardiac muscle conducting tissue.",
-    "topicExplanation": "Bundle of His is specialised cardiac muscle conducting tissue. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Bundle of His is specialised cardiac muscle conducting tissue.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "body-fluids",
@@ -421,7 +421,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in body fluids."
+    "concept": "Key concept in body fluids."
   },
   {
     "id": "h21",
@@ -434,7 +434,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Lub (S1) = closure of mitral and tricuspid valves.",
-    "topicExplanation": "Lub (S1) = closure of mitral and tricuspid valves. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Lub (S1) = closure of mitral and tricuspid valves.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "body-fluids",
@@ -442,7 +442,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in body fluids."
+    "concept": "Key concept in body fluids."
   },
   {
     "id": "h22",
@@ -455,7 +455,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 3,
     "explanation": "Emulsification is fat digestion, not urine formation.",
-    "topicExplanation": "Emulsification is fat digestion, not urine formation. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Emulsification is fat digestion, not urine formation.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "excretory",
@@ -463,7 +463,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in excretory."
+    "concept": "Key concept in excretory."
   },
   {
     "id": "h23",
@@ -476,7 +476,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "PCT reabsorbs bulk of water and solutes.",
-    "topicExplanation": "PCT reabsorbs bulk of water and solutes. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "PCT reabsorbs bulk of water and solutes.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "excretory",
@@ -484,7 +484,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in excretory."
+    "concept": "Key concept in excretory."
   },
   {
     "id": "h24",
@@ -497,7 +497,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Red fibres: myoglobin, mitochondria, aerobic.",
-    "topicExplanation": "Red fibres: myoglobin, mitochondria, aerobic. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Red fibres: myoglobin, mitochondria, aerobic.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "locomotion",
@@ -505,7 +505,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in locomotion."
+    "concept": "Key concept in locomotion."
   },
   {
     "id": "h25",
@@ -518,7 +518,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Action potential jumps between nodes of Ranvier in myelinated axons.",
-    "topicExplanation": "Action potential jumps between nodes of Ranvier in myelinated axons. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Action potential jumps between nodes of Ranvier in myelinated axons.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "neural",
@@ -526,7 +526,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in neural."
+    "concept": "Key concept in neural."
   },
   {
     "id": "h26",
@@ -539,7 +539,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "Optic disc has no rods/cones → blind spot.",
-    "topicExplanation": "Optic disc has no rods/cones → blind spot. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Optic disc has no rods/cones → blind spot.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "neural",
@@ -547,7 +547,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in neural."
+    "concept": "Key concept in neural."
   },
   {
     "id": "h27",
@@ -560,7 +560,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Hypothyroidism in infancy → cretinism.",
-    "topicExplanation": "Hypothyroidism in infancy → cretinism. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Hypothyroidism in infancy → cretinism.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "chemical-coord",
@@ -568,7 +568,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in chemical coord."
+    "concept": "Key concept in chemical coord."
   },
   {
     "id": "h28",
@@ -581,7 +581,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Lack of ADH → diabetes insipidus (dilute urine).",
-    "topicExplanation": "Lack of ADH → diabetes insipidus (dilute urine). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Lack of ADH → diabetes insipidus (dilute urine).",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "chemical-coord",
@@ -589,7 +589,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in chemical coord."
+    "concept": "Key concept in chemical coord."
   },
   {
     "id": "h29",
@@ -602,7 +602,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Fungi: chitin wall, heterotrophic absorption.",
-    "topicExplanation": "Fungi: chitin wall, heterotrophic absorption. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Fungi: chitin wall, heterotrophic absorption.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "bio-classification",
@@ -610,7 +610,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in bio classification."
+    "concept": "Key concept in bio classification."
   },
   {
     "id": "h30",
@@ -623,7 +623,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Many algae show isogamy (e.g. some Chlamydomonas).",
-    "topicExplanation": "Many algae show isogamy (e.g. some Chlamydomonas). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Many algae show isogamy (e.g. some Chlamydomonas).",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "plant-kingdom",
@@ -631,7 +631,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in plant kingdom."
+    "concept": "Key concept in plant kingdom."
   },
   {
     "id": "h31",
@@ -644,7 +644,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Chordates have notochord at some stage; in vertebrates it is largely replaced by vertebral column.",
-    "topicExplanation": "Chordates have notochord at some stage; in vertebrates it is largely replaced by vertebral column. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Chordates have notochord at some stage; in vertebrates it is largely replaced by vertebral column.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "animal-kingdom",
@@ -652,7 +652,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in animal kingdom."
+    "concept": "Key concept in animal kingdom."
   },
   {
     "id": "h32",
@@ -665,7 +665,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Epigynous → inferior ovary (e.g. guava, cucumber).",
-    "topicExplanation": "Epigynous → inferior ovary (e.g. guava, cucumber). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Epigynous → inferior ovary (e.g. guava, cucumber).",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "morphology-plants",
@@ -673,7 +673,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in morphology plants."
+    "concept": "Key concept in morphology plants."
   },
   {
     "id": "h33",
@@ -686,7 +686,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "Cork cambium (phellogen) is lateral meristem.",
-    "topicExplanation": "Cork cambium (phellogen) is lateral meristem. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Cork cambium (phellogen) is lateral meristem.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "anatomy-plants",
@@ -694,7 +694,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in anatomy plants."
+    "concept": "Key concept in anatomy plants."
   },
   {
     "id": "h34",
@@ -707,7 +707,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Male gamete + polar nuclei → PEN → endosperm.",
-    "topicExplanation": "Male gamete + polar nuclei → PEN → endosperm. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Male gamete + polar nuclei → PEN → endosperm.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "sexual-plants",
@@ -715,7 +715,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in sexual plants."
+    "concept": "Key concept in sexual plants."
   },
   {
     "id": "h35",
@@ -728,7 +728,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Pollen grain is the male gametophyte.",
-    "topicExplanation": "Pollen grain is the male gametophyte. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Pollen grain is the male gametophyte.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "sexual-plants",
@@ -736,7 +736,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in sexual plants."
+    "concept": "Key concept in sexual plants."
   },
   {
     "id": "h36",
@@ -749,7 +749,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Oogenesis produces polar bodies.",
-    "topicExplanation": "Oogenesis produces polar bodies. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Oogenesis produces polar bodies.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "human-reproduction",
@@ -757,7 +757,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in human reproduction."
+    "concept": "Key concept in human reproduction."
   },
   {
     "id": "h37",
@@ -770,7 +770,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "LH surge triggers ovulation.",
-    "topicExplanation": "LH surge triggers ovulation. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "LH surge triggers ovulation.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "human-reproduction",
@@ -778,7 +778,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in human reproduction."
+    "concept": "Key concept in human reproduction."
   },
   {
     "id": "h38",
@@ -791,7 +791,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Cu-T releases Cu²⁺ which is spermicidal and alters uterine environment.",
-    "topicExplanation": "Cu-T releases Cu²⁺ which is spermicidal and alters uterine environment. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Cu-T releases Cu²⁺ which is spermicidal and alters uterine environment.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "reproductive-health",
@@ -799,7 +799,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in reproductive health."
+    "concept": "Key concept in reproductive health."
   },
   {
     "id": "h39",
@@ -812,7 +812,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Tt × tt → 1:1 phenotypic.",
-    "topicExplanation": "Tt × tt → 1:1 phenotypic. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Tt × tt → 1:1 phenotypic.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "genetics",
@@ -820,7 +820,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in genetics."
+    "concept": "Key concept in genetics."
   },
   {
     "id": "h40",
@@ -833,7 +833,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "No crossing over → only parental combinations.",
-    "topicExplanation": "No crossing over → only parental combinations. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "No crossing over → only parental combinations.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "genetics",
@@ -841,7 +841,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in genetics."
+    "concept": "Key concept in genetics."
   },
   {
     "id": "h41",
@@ -854,7 +854,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Down = 21 trisomy.",
-    "topicExplanation": "Down = 21 trisomy. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Down = 21 trisomy.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "genetics",
@@ -862,7 +862,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in genetics."
+    "concept": "Key concept in genetics."
   },
   {
     "id": "h42",
@@ -875,7 +875,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Ligase seals nicks between Okazaki fragments.",
-    "topicExplanation": "Ligase seals nicks between Okazaki fragments. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Ligase seals nicks between Okazaki fragments.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "molecular-basis",
@@ -883,7 +883,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in molecular basis."
+    "concept": "Key concept in molecular basis."
   },
   {
     "id": "h43",
@@ -896,7 +896,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Transcription initiates at promoter.",
-    "topicExplanation": "Transcription initiates at promoter. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Transcription initiates at promoter.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "molecular-basis",
@@ -904,7 +904,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in molecular basis."
+    "concept": "Key concept in molecular basis."
   },
   {
     "id": "h44",
@@ -917,7 +917,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Standard features of genetic code.",
-    "topicExplanation": "Standard features of genetic code. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Standard features of genetic code.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "molecular-basis",
@@ -925,7 +925,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in molecular basis."
+    "concept": "Key concept in molecular basis."
   },
   {
     "id": "h45",
@@ -938,7 +938,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Variable Number Tandem Repeats used in fingerprinting.",
-    "topicExplanation": "Variable Number Tandem Repeats used in fingerprinting. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Variable Number Tandem Repeats used in fingerprinting.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "molecular-basis",
@@ -946,7 +946,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in molecular basis."
+    "concept": "Key concept in molecular basis."
   },
   {
     "id": "h46",
@@ -959,7 +959,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 3,
     "explanation": "Selection violates H–W equilibrium.",
-    "topicExplanation": "Selection violates H–W equilibrium. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Selection violates H–W equilibrium.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "evolution",
@@ -967,7 +967,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in evolution."
+    "concept": "Key concept in evolution."
   },
   {
     "id": "h47",
@@ -980,7 +980,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Peppered moth – directional selection.",
-    "topicExplanation": "Peppered moth – directional selection. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Peppered moth – directional selection.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "evolution",
@@ -988,7 +988,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in evolution."
+    "concept": "Key concept in evolution."
   },
   {
     "id": "h48",
@@ -1001,7 +1001,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Interferons protect against viral infection.",
-    "topicExplanation": "Interferons protect against viral infection. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Interferons protect against viral infection.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "human-health",
@@ -1009,7 +1009,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in human health."
+    "concept": "Key concept in human health."
   },
   {
     "id": "h49",
@@ -1022,7 +1022,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "HIV is a retrovirus.",
-    "topicExplanation": "HIV is a retrovirus. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "HIV is a retrovirus.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "human-health",
@@ -1030,7 +1030,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in human health."
+    "concept": "Key concept in human health."
   },
   {
     "id": "h50",
@@ -1043,7 +1043,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "A. niger used for citric acid.",
-    "topicExplanation": "A. niger used for citric acid. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "A. niger used for citric acid.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "microbes",
@@ -1051,7 +1051,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in microbes."
+    "concept": "Key concept in microbes."
   },
   {
     "id": "h51",
@@ -1064,7 +1064,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "REs recognise palindromic sequences.",
-    "topicExplanation": "REs recognise palindromic sequences. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "REs recognise palindromic sequences.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "biotech-principles",
@@ -1072,7 +1072,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in biotech principles."
+    "concept": "Key concept in biotech principles."
   },
   {
     "id": "h52",
@@ -1085,7 +1085,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "cry genes from B. thuringiensis.",
-    "topicExplanation": "cry genes from B. thuringiensis. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "cry genes from B. thuringiensis.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "biotech-apps",
@@ -1093,7 +1093,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in biotech apps."
+    "concept": "Key concept in biotech apps."
   },
   {
     "id": "h53",
@@ -1106,7 +1106,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Energy flow is unidirectional.",
-    "topicExplanation": "Energy flow is unidirectional. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Energy flow is unidirectional.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "ecosystem",
@@ -1114,7 +1114,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in ecosystem."
+    "concept": "Key concept in ecosystem."
   },
   {
     "id": "h54",
@@ -1127,7 +1127,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Energy pyramid is always upright.",
-    "topicExplanation": "Energy pyramid is always upright. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Energy pyramid is always upright.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "ecosystem",
@@ -1135,7 +1135,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in ecosystem."
+    "concept": "Key concept in ecosystem."
   },
   {
     "id": "h55",
@@ -1148,7 +1148,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Sacred groves protect biodiversity in-situ.",
-    "topicExplanation": "Sacred groves protect biodiversity in-situ. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Sacred groves protect biodiversity in-situ.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "biodiversity",
@@ -1156,7 +1156,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in biodiversity."
+    "concept": "Key concept in biodiversity."
   },
   {
     "id": "h56",
@@ -1169,7 +1169,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Montreal Protocol controls ODS.",
-    "topicExplanation": "Montreal Protocol controls ODS. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Montreal Protocol controls ODS.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "environment-issues",
@@ -1177,7 +1177,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in environment issues."
+    "concept": "Key concept in environment issues."
   },
   {
     "id": "h57",
@@ -1190,7 +1190,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "11.2 L = 0.5 mol → 0.5 NA molecules.",
-    "topicExplanation": "11.2 L = 0.5 mol → 0.5 NA molecules. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "11.2 L = 0.5 mol → 0.5 NA molecules.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "basic-concepts",
@@ -1198,7 +1198,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in basic concepts."
+    "concept": "Key concept in basic concepts."
   },
   {
     "id": "h58",
@@ -1211,7 +1211,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "l=2 → d orbital.",
-    "topicExplanation": "l=2 → d orbital. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "l=2 → d orbital.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "structure-atom",
@@ -1219,7 +1219,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in structure atom."
+    "concept": "Key concept in structure atom."
   },
   {
     "id": "h59",
@@ -1232,7 +1232,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Spontaneous ⇒ ΔG negative.",
-    "topicExplanation": "Spontaneous ⇒ ΔG negative. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Spontaneous ⇒ ΔG negative.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "thermo",
@@ -1240,7 +1240,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in thermo."
+    "concept": "Key concept in thermo."
   },
   {
     "id": "h60",
@@ -1253,7 +1253,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "ΔH depends only on initial & final states.",
-    "topicExplanation": "ΔH depends only on initial & final states. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "ΔH depends only on initial & final states.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "thermo",
@@ -1261,7 +1261,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in thermo."
+    "concept": "Key concept in thermo."
   },
   {
     "id": "h61",
@@ -1274,7 +1274,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Δn = −2 ⇒ Kp=Kc(RT)^{Δn}=Kc(RT)⁻².",
-    "topicExplanation": "Δn = −2 ⇒ Kp=Kc(RT)^{Δn}=Kc(RT)⁻². Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Δn = −2 ⇒ Kp=Kc(RT)^{Δn}=Kc(RT)⁻².",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "equilibrium",
@@ -1282,7 +1282,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in equilibrium."
+    "concept": "Key concept in equilibrium."
   },
   {
     "id": "h62",
@@ -1295,7 +1295,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "pH = pKa + log([A⁻]/[HA]).",
-    "topicExplanation": "pH = pKa + log([A⁻]/[HA]). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "pH = pKa + log([A⁻]/[HA]).",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "equilibrium",
@@ -1303,7 +1303,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in equilibrium."
+    "concept": "Key concept in equilibrium."
   },
   {
     "id": "h63",
@@ -1316,7 +1316,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Dissociation increases particle number → i>1.",
-    "topicExplanation": "Dissociation increases particle number → i>1. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Dissociation increases particle number → i>1.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "solutions",
@@ -1324,7 +1324,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in solutions."
+    "concept": "Key concept in solutions."
   },
   {
     "id": "h64",
@@ -1337,7 +1337,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "At equilibrium E=0 and ΔG=0.",
-    "topicExplanation": "At equilibrium E=0 and ΔG=0. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "At equilibrium E=0 and ΔG=0.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "electrochemistry",
@@ -1345,7 +1345,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in electrochemistry."
+    "concept": "Key concept in electrochemistry."
   },
   {
     "id": "h65",
@@ -1358,7 +1358,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "ln k = ln A − Ea/RT.",
-    "topicExplanation": "ln k = ln A − Ea/RT. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "ln k = ln A − Ea/RT.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "chemical-kinetics",
@@ -1366,7 +1366,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in chemical kinetics."
+    "concept": "Key concept in chemical kinetics."
   },
   {
     "id": "h66",
@@ -1379,7 +1379,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Order can be fractional; molecularity is integer.",
-    "topicExplanation": "Order can be fractional; molecularity is integer. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Order can be fractional; molecularity is integer.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "chemical-kinetics",
@@ -1387,7 +1387,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in chemical kinetics."
+    "concept": "Key concept in chemical kinetics."
   },
   {
     "id": "h67",
@@ -1400,7 +1400,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Colloids scatter light → Tyndall effect.",
-    "topicExplanation": "Colloids scatter light → Tyndall effect. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Colloids scatter light → Tyndall effect.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "surface-chemistry",
@@ -1408,7 +1408,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in surface chemistry."
+    "concept": "Key concept in surface chemistry."
   },
   {
     "id": "h68",
@@ -1421,7 +1421,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Across period IE generally increases.",
-    "topicExplanation": "Across period IE generally increases. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Across period IE generally increases.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "periodic",
@@ -1429,7 +1429,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in periodic."
+    "concept": "Key concept in periodic."
   },
   {
     "id": "h69",
@@ -1442,7 +1442,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "SO₂ is sp² (bent, resonance).",
-    "topicExplanation": "SO₂ is sp² (bent, resonance). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "SO₂ is sp² (bent, resonance).",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "chemical-bonding",
@@ -1450,7 +1450,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in chemical bonding."
+    "concept": "Key concept in chemical bonding."
   },
   {
     "id": "h70",
@@ -1463,7 +1463,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "O₂⁺ has bond order 2.5.",
-    "topicExplanation": "O₂⁺ has bond order 2.5. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "O₂⁺ has bond order 2.5.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "chemical-bonding",
@@ -1471,7 +1471,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in chemical bonding."
+    "concept": "Key concept in chemical bonding."
   },
   {
     "id": "h71",
@@ -1484,7 +1484,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "Li has most negative E° due to hydration enthalpy.",
-    "topicExplanation": "Li has most negative E° due to hydration enthalpy. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Li has most negative E° due to hydration enthalpy.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "s-block",
@@ -1492,7 +1492,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in s block."
+    "concept": "Key concept in s block."
   },
   {
     "id": "h72",
@@ -1505,7 +1505,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Inert pair effect increases down group; least for N.",
-    "topicExplanation": "Inert pair effect increases down group; least for N. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Inert pair effect increases down group; least for N.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "p-block",
@@ -1513,7 +1513,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in p block."
+    "concept": "Key concept in p block."
   },
   {
     "id": "h73",
@@ -1526,7 +1526,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "ICl is interhalogen.",
-    "topicExplanation": "ICl is interhalogen. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "ICl is interhalogen.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "p-block",
@@ -1534,7 +1534,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in p block."
+    "concept": "Key concept in p block."
   },
   {
     "id": "h74",
@@ -1547,7 +1547,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Zn: 3d¹⁰; no incomplete d in common ions.",
-    "topicExplanation": "Zn: 3d¹⁰; no incomplete d in common ions. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Zn: 3d¹⁰; no incomplete d in common ions.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "d-f-block",
@@ -1555,7 +1555,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in d f block."
+    "concept": "Key concept in d f block."
   },
   {
     "id": "h75",
@@ -1568,7 +1568,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Ionisation isomerism – different ions outside coordination sphere.",
-    "topicExplanation": "Ionisation isomerism – different ions outside coordination sphere. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Ionisation isomerism – different ions outside coordination sphere.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "coordination",
@@ -1576,7 +1576,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in coordination."
+    "concept": "Key concept in coordination."
   },
   {
     "id": "h76",
@@ -1589,7 +1589,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "4 NH₃ neutral, 2 Cl⁻ → Co +3 for overall +1.",
-    "topicExplanation": "4 NH₃ neutral, 2 Cl⁻ → Co +3 for overall +1. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "4 NH₃ neutral, 2 Cl⁻ → Co +3 for overall +1.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "coordination",
@@ -1597,7 +1597,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in coordination."
+    "concept": "Key concept in coordination."
   },
   {
     "id": "h77",
@@ -1610,7 +1610,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "±I effect via σ bonds.",
-    "topicExplanation": "±I effect via σ bonds. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "±I effect via σ bonds.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "organic-basics",
@@ -1618,7 +1618,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in organic basics."
+    "concept": "Key concept in organic basics."
   },
   {
     "id": "h78",
@@ -1631,7 +1631,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "H to C-1, Br to C-2.",
-    "topicExplanation": "H to C-1, Br to C-2. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "H to C-1, Br to C-2.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "hydrocarbons",
@@ -1639,7 +1639,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in hydrocarbons."
+    "concept": "Key concept in hydrocarbons."
   },
   {
     "id": "h79",
@@ -1652,7 +1652,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Aromatic stability favours substitution.",
-    "topicExplanation": "Aromatic stability favours substitution. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Aromatic stability favours substitution.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "hydrocarbons",
@@ -1660,7 +1660,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in hydrocarbons."
+    "concept": "Key concept in hydrocarbons."
   },
   {
     "id": "h80",
@@ -1673,7 +1673,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "SN1 rate = k[RX].",
-    "topicExplanation": "SN1 rate = k[RX]. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "SN1 rate = k[RX].",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "haloalkanes",
@@ -1681,7 +1681,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in haloalkanes."
+    "concept": "Key concept in haloalkanes."
   },
   {
     "id": "h81",
@@ -1694,7 +1694,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Reimer–Tiemann → o-hydroxybenzaldehyde.",
-    "topicExplanation": "Reimer–Tiemann → o-hydroxybenzaldehyde. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Reimer–Tiemann → o-hydroxybenzaldehyde.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "alcohols-phenols",
@@ -1702,7 +1702,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in alcohols phenols."
+    "concept": "Key concept in alcohols phenols."
   },
   {
     "id": "h82",
@@ -1715,7 +1715,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "HCHO, C₆H₅CHO etc. without α-H undergo Cannizzaro.",
-    "topicExplanation": "HCHO, C₆H₅CHO etc. without α-H undergo Cannizzaro. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "HCHO, C₆H₅CHO etc. without α-H undergo Cannizzaro.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "aldehydes-ketones",
@@ -1723,7 +1723,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in aldehydes ketones."
+    "concept": "Key concept in aldehydes ketones."
   },
   {
     "id": "h83",
@@ -1736,7 +1736,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Primary amines give foul isocyanide (carbylamine).",
-    "topicExplanation": "Primary amines give foul isocyanide (carbylamine). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Primary amines give foul isocyanide (carbylamine).",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "amines",
@@ -1744,7 +1744,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in amines."
+    "concept": "Key concept in amines."
   },
   {
     "id": "h84",
@@ -1757,7 +1757,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Glucose shows mutarotation (α/β anomers).",
-    "topicExplanation": "Glucose shows mutarotation (α/β anomers). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Glucose shows mutarotation (α/β anomers).",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "biomolecules-chem",
@@ -1765,7 +1765,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in biomolecules chem."
+    "concept": "Key concept in biomolecules chem."
   },
   {
     "id": "h85",
@@ -1778,7 +1778,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "E=hν ⇒ h=E/ν → [ML²T⁻²]/[T⁻¹]=[ML²T⁻¹].",
-    "topicExplanation": "E=hν ⇒ h=E/ν → [ML²T⁻²]/[T⁻¹]=[ML²T⁻¹]. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "E=hν ⇒ h=E/ν → [ML²T⁻²]/[T⁻¹]=[ML²T⁻¹].",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "units-measurements",
@@ -1786,7 +1786,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in units measurements."
+    "concept": "Key concept in units measurements."
   },
   {
     "id": "h86",
@@ -1799,7 +1799,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "θ and 90°−θ give same range.",
-    "topicExplanation": "θ and 90°−θ give same range. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "θ and 90°−θ give same range.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "motion-plane",
@@ -1807,7 +1807,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in motion plane."
+    "concept": "Key concept in motion plane."
   },
   {
     "id": "h87",
@@ -1820,7 +1820,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Fmin = μs N = μs mg.",
-    "topicExplanation": "Fmin = μs N = μs mg. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Fmin = μs N = μs mg.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "laws-motion",
@@ -1828,7 +1828,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in laws motion."
+    "concept": "Key concept in laws motion."
   },
   {
     "id": "h88",
@@ -1841,7 +1841,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Momentum conserved; KE not conserved in inelastic.",
-    "topicExplanation": "Momentum conserved; KE not conserved in inelastic. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Momentum conserved; KE not conserved in inelastic.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "work-energy",
@@ -1849,7 +1849,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in work energy."
+    "concept": "Key concept in work energy."
   },
   {
     "id": "h89",
@@ -1862,7 +1862,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "About diameter: (1/2)MR² by perpendicular axis theorem.",
-    "topicExplanation": "About diameter: (1/2)MR² by perpendicular axis theorem. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "About diameter: (1/2)MR² by perpendicular axis theorem.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "rotational",
@@ -1870,7 +1870,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in rotational."
+    "concept": "Key concept in rotational."
   },
   {
     "id": "h90",
@@ -1883,7 +1883,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "v≈√(gR)≈7.9–8 km/s; escape is 11.2.",
-    "topicExplanation": "v≈√(gR)≈7.9–8 km/s; escape is 11.2. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "v≈√(gR)≈7.9–8 km/s; escape is 11.2.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "gravitation",
@@ -1891,7 +1891,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in gravitation."
+    "concept": "Key concept in gravitation."
   },
   {
     "id": "h91",
@@ -1904,7 +1904,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Mechanical energy conservation for ideal fluid.",
-    "topicExplanation": "Mechanical energy conservation for ideal fluid. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Mechanical energy conservation for ideal fluid.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "mechanical-fluids",
@@ -1912,7 +1912,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in mechanical fluids."
+    "concept": "Key concept in mechanical fluids."
   },
   {
     "id": "h92",
@@ -1925,7 +1925,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "η=1−T2/T1.",
-    "topicExplanation": "η=1−T2/T1. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "η=1−T2/T1.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "thermodynamics-phy",
@@ -1933,7 +1933,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in thermodynamics phy."
+    "concept": "Key concept in thermodynamics phy."
   },
   {
     "id": "h93",
@@ -1946,7 +1946,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "a=−ω²x; max at extremes.",
-    "topicExplanation": "a=−ω²x; max at extremes. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "a=−ω²x; max at extremes.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "oscillations",
@@ -1954,7 +1954,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in oscillations."
+    "concept": "Key concept in oscillations."
   },
   {
     "id": "h94",
@@ -1967,7 +1967,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Approach increases apparent frequency.",
-    "topicExplanation": "Approach increases apparent frequency. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Approach increases apparent frequency.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "waves",
@@ -1975,7 +1975,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in waves."
+    "concept": "Key concept in waves."
   },
   {
     "id": "h95",
@@ -1988,7 +1988,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Gauss law → E=0 inside shell.",
-    "topicExplanation": "Gauss law → E=0 inside shell. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Gauss law → E=0 inside shell.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "electric-charges",
@@ -1996,7 +1996,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in electric charges."
+    "concept": "Key concept in electric charges."
   },
   {
     "id": "h96",
@@ -2009,7 +2009,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "1/Cs=Σ(1/Ci) → Cs smaller than smallest.",
-    "topicExplanation": "1/Cs=Σ(1/Ci) → Cs smaller than smallest. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "1/Cs=Σ(1/Ci) → Cs smaller than smallest.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "electrostatics",
@@ -2017,7 +2017,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in electrostatics."
+    "concept": "Key concept in electrostatics."
   },
   {
     "id": "h97",
@@ -2030,7 +2030,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "ΣIR = ΣE → energy conservation.",
-    "topicExplanation": "ΣIR = ΣE → energy conservation. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "ΣIR = ΣE → energy conservation.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "current-electricity",
@@ -2038,7 +2038,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in current electricity."
+    "concept": "Key concept in current electricity."
   },
   {
     "id": "h98",
@@ -2051,7 +2051,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "F=q(v×B); parallel ⇒ sin0=0.",
-    "topicExplanation": "F=q(v×B); parallel ⇒ sin0=0. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "F=q(v×B); parallel ⇒ sin0=0.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "moving-charges",
@@ -2059,7 +2059,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in moving charges."
+    "concept": "Key concept in moving charges."
   },
   {
     "id": "h99",
@@ -2072,7 +2072,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Φ in weber (Wb).",
-    "topicExplanation": "Φ in weber (Wb). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Φ in weber (Wb).",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "emi",
@@ -2080,7 +2080,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in emi."
+    "concept": "Key concept in emi."
   },
   {
     "id": "h100",
@@ -2093,7 +2093,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "XL=XC ⇒ Z=R minimum.",
-    "topicExplanation": "XL=XC ⇒ Z=R minimum. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "XL=XC ⇒ Z=R minimum.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "ac",
@@ -2101,7 +2101,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in ac."
+    "concept": "Key concept in ac."
   },
   {
     "id": "h101",
@@ -2114,7 +2114,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "P=1/f(m)=1/0.5=+2 D.",
-    "topicExplanation": "P=1/f(m)=1/0.5=+2 D. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "P=1/f(m)=1/0.5=+2 D.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "optics",
@@ -2122,7 +2122,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in optics."
+    "concept": "Key concept in optics."
   },
   {
     "id": "h102",
@@ -2135,7 +2135,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "β=λD/d ∝ 1/d.",
-    "topicExplanation": "β=λD/d ∝ 1/d. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "β=λD/d ∝ 1/d.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "wave-optics",
@@ -2143,7 +2143,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in wave optics."
+    "concept": "Key concept in wave optics."
   },
   {
     "id": "h103",
@@ -2156,7 +2156,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "KEmax=hν−φ → Vs depends on frequency.",
-    "topicExplanation": "KEmax=hν−φ → Vs depends on frequency. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "KEmax=hν−φ → Vs depends on frequency.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "dual-nature",
@@ -2164,7 +2164,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in dual nature."
+    "concept": "Key concept in dual nature."
   },
   {
     "id": "h104",
@@ -2177,7 +2177,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "En∝−1/n².",
-    "topicExplanation": "En∝−1/n². Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "En∝−1/n².",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "atoms",
@@ -2185,7 +2185,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in atoms."
+    "concept": "Key concept in atoms."
   },
   {
     "id": "h105",
@@ -2198,7 +2198,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "(1/2)^4=1/16.",
-    "topicExplanation": "(1/2)^4=1/16. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "(1/2)^4=1/16.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "nuclei",
@@ -2206,7 +2206,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in nuclei."
+    "concept": "Key concept in nuclei."
   },
   {
     "id": "h106",
@@ -2219,7 +2219,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Forward bias reduces barrier height.",
-    "topicExplanation": "Forward bias reduces barrier height. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Forward bias reduces barrier height.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "semiconductors",
@@ -2227,7 +2227,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in semiconductors."
+    "concept": "Key concept in semiconductors."
   },
   {
     "id": "h107",
@@ -2240,7 +2240,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Endothelium is simple squamous.",
-    "topicExplanation": "Endothelium is simple squamous. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Endothelium is simple squamous.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "structural-animals",
@@ -2248,7 +2248,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in structural animals."
+    "concept": "Key concept in structural animals."
   },
   {
     "id": "h108",
@@ -2261,7 +2261,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Tendon: muscle–bone; ligament: bone–bone.",
-    "topicExplanation": "Tendon: muscle–bone; ligament: bone–bone. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Tendon: muscle–bone; ligament: bone–bone.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "structural-animals",
@@ -2269,7 +2269,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in structural animals."
+    "concept": "Key concept in structural animals."
   },
   {
     "id": "h109",
@@ -2282,7 +2282,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Fungus–root mutualism.",
-    "topicExplanation": "Fungus–root mutualism. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Fungus–root mutualism.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "organisms-populations",
@@ -2290,7 +2290,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in organisms populations."
+    "concept": "Key concept in organisms populations."
   },
   {
     "id": "h110",
@@ -2303,7 +2303,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Verhulst–Pearl logistic = sigmoid.",
-    "topicExplanation": "Verhulst–Pearl logistic = sigmoid. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Verhulst–Pearl logistic = sigmoid.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "organisms-populations",
@@ -2311,7 +2311,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in organisms populations."
+    "concept": "Key concept in organisms populations."
   },
   {
     "id": "h111",
@@ -2324,7 +2324,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "HYV wheat/rice – Green Revolution.",
-    "topicExplanation": "HYV wheat/rice – Green Revolution. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "HYV wheat/rice – Green Revolution.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "strategies-food",
@@ -2332,7 +2332,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in strategies food."
+    "concept": "Key concept in strategies food."
   },
   {
     "id": "h112",
@@ -2345,7 +2345,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "PCR amplifies DNA.",
-    "topicExplanation": "PCR amplifies DNA. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "PCR amplifies DNA.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "biotech-principles",
@@ -2353,7 +2353,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in biotech principles."
+    "concept": "Key concept in biotech principles."
   },
   {
     "id": "h113",
@@ -2366,7 +2366,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "rDNA human insulin (Eli Lilly).",
-    "topicExplanation": "rDNA human insulin (Eli Lilly). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "rDNA human insulin (Eli Lilly).",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "biotech-apps",
@@ -2374,7 +2374,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in biotech apps."
+    "concept": "Key concept in biotech apps."
   },
   {
     "id": "h114",
@@ -2387,7 +2387,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "2K + 2Cr + 7O: Cr is +6.",
-    "topicExplanation": "2K + 2Cr + 7O: Cr is +6. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "2K + 2Cr + 7O: Cr is +6.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "redox",
@@ -2395,7 +2395,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in redox."
+    "concept": "Key concept in redox."
   },
   {
     "id": "h115",
@@ -2408,7 +2408,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Λm in S cm² mol⁻¹.",
-    "topicExplanation": "Λm in S cm² mol⁻¹. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Λm in S cm² mol⁻¹.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "electrochemistry",
@@ -2416,7 +2416,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in electrochemistry."
+    "concept": "Key concept in electrochemistry."
   },
   {
     "id": "h116",
@@ -2429,7 +2429,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "H₂O₂ shows both behaviours.",
-    "topicExplanation": "H₂O₂ shows both behaviours. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "H₂O₂ shows both behaviours.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "hydrogen",
@@ -2437,7 +2437,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in hydrogen."
+    "concept": "Key concept in hydrogen."
   },
   {
     "id": "h117",
@@ -2450,7 +2450,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "CFCs / freons.",
-    "topicExplanation": "CFCs / freons. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "CFCs / freons.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "haloalkanes",
@@ -2458,7 +2458,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in haloalkanes."
+    "concept": "Key concept in haloalkanes."
   },
   {
     "id": "h118",
@@ -2471,7 +2471,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Nylon-6,6 is condensation (hexamethylenediamine + adipic acid).",
-    "topicExplanation": "Nylon-6,6 is condensation (hexamethylenediamine + adipic acid). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Nylon-6,6 is condensation (hexamethylenediamine + adipic acid).",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "polymers",
@@ -2479,7 +2479,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in polymers."
+    "concept": "Key concept in polymers."
   },
   {
     "id": "h119",
@@ -2492,7 +2492,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "v²−u²=2as.",
-    "topicExplanation": "v²−u²=2as. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "v²−u²=2as.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "motion-straight",
@@ -2500,7 +2500,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in motion straight."
+    "concept": "Key concept in motion straight."
   },
   {
     "id": "h120",
@@ -2513,7 +2513,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Equal areas – angular momentum conservation.",
-    "topicExplanation": "Equal areas – angular momentum conservation. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Equal areas – angular momentum conservation.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "gravitation",
@@ -2521,7 +2521,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in gravitation."
+    "concept": "Key concept in gravitation."
   },
   {
     "id": "h121",
@@ -2534,7 +2534,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Kirchhoff: good absorbers are good emitters.",
-    "topicExplanation": "Kirchhoff: good absorbers are good emitters. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Kirchhoff: good absorbers are good emitters.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "thermal-properties",
@@ -2542,7 +2542,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in thermal properties."
+    "concept": "Key concept in thermal properties."
   },
   {
     "id": "h122",
@@ -2555,7 +2555,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "(1/2)m⟨v²⟩∝T.",
-    "topicExplanation": "(1/2)m⟨v²⟩∝T. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "(1/2)m⟨v²⟩∝T.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "kinetic-theory",
@@ -2563,7 +2563,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in kinetic theory."
+    "concept": "Key concept in kinetic theory."
   },
   {
     "id": "h123",
@@ -2576,7 +2576,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Diamagnetic χ is small and negative.",
-    "topicExplanation": "Diamagnetic χ is small and negative. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Diamagnetic χ is small and negative.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "magnetism-matter",
@@ -2584,7 +2584,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in magnetism matter."
+    "concept": "Key concept in magnetism matter."
   },
   {
     "id": "h124",
@@ -2597,7 +2597,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Decreasing wavelength across spectrum toward γ.",
-    "topicExplanation": "Decreasing wavelength across spectrum toward γ. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Decreasing wavelength across spectrum toward γ.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "em-waves",
@@ -2605,7 +2605,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in em waves."
+    "concept": "Key concept in em waves."
   },
   {
     "id": "h125",
@@ -2618,7 +2618,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "μ depends on wavelength → dispersion.",
-    "topicExplanation": "μ depends on wavelength → dispersion. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "μ depends on wavelength → dispersion.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "optics",
@@ -2626,7 +2626,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in optics."
+    "concept": "Key concept in optics."
   },
   {
     "id": "h126",
@@ -2639,7 +2639,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Significant diffraction when size ~ λ.",
-    "topicExplanation": "Significant diffraction when size ~ λ. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Significant diffraction when size ~ λ.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "wave-optics",
@@ -2647,7 +2647,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in wave optics."
+    "concept": "Key concept in wave optics."
   },
   {
     "id": "h127",
@@ -2660,7 +2660,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Standard hierarchy: Kingdom to Species.",
-    "topicExplanation": "Standard hierarchy: Kingdom to Species. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Standard hierarchy: Kingdom to Species.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "living-world",
@@ -2668,7 +2668,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in living world."
+    "concept": "Key concept in living world."
   },
   {
     "id": "h128",
@@ -2681,7 +2681,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "International Code of Botanical Nomenclature.",
-    "topicExplanation": "International Code of Botanical Nomenclature. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "International Code of Botanical Nomenclature.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "living-world",
@@ -2689,7 +2689,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in living world."
+    "concept": "Key concept in living world."
   },
   {
     "id": "h129",
@@ -2702,7 +2702,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Keys use contrasting characters.",
-    "topicExplanation": "Keys use contrasting characters. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Keys use contrasting characters.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "living-world",
@@ -2710,7 +2710,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in living world."
+    "concept": "Key concept in living world."
   },
   {
     "id": "h130",
@@ -2723,7 +2723,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Viroids are naked RNA, no coat.",
-    "topicExplanation": "Viroids are naked RNA, no coat. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Viroids are naked RNA, no coat.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "bio-classification",
@@ -2731,7 +2731,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in bio classification."
+    "concept": "Key concept in bio classification."
   },
   {
     "id": "h131",
@@ -2744,7 +2744,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Prions = proteinaceous infectious particles.",
-    "topicExplanation": "Prions = proteinaceous infectious particles. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Prions = proteinaceous infectious particles.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "bio-classification",
@@ -2752,7 +2752,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in bio classification."
+    "concept": "Key concept in bio classification."
   },
   {
     "id": "h132",
@@ -2765,7 +2765,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "Phages infect bacteria.",
-    "topicExplanation": "Phages infect bacteria. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Phages infect bacteria.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "bio-classification",
@@ -2773,7 +2773,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in bio classification."
+    "concept": "Key concept in bio classification."
   },
   {
     "id": "h133",
@@ -2786,7 +2786,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "AUG codes methionine / start.",
-    "topicExplanation": "AUG codes methionine / start. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "AUG codes methionine / start.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "molecular-basis",
@@ -2794,7 +2794,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in molecular basis."
+    "concept": "Key concept in molecular basis."
   },
   {
     "id": "h134",
@@ -2807,7 +2807,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Peptide bond formation is ribozyme-catalysed.",
-    "topicExplanation": "Peptide bond formation is ribozyme-catalysed. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Peptide bond formation is ribozyme-catalysed.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "molecular-basis",
@@ -2815,7 +2815,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in molecular basis."
+    "concept": "Key concept in molecular basis."
   },
   {
     "id": "h135",
@@ -2828,7 +2828,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "mRNA has 5' and 3' UTRs.",
-    "topicExplanation": "mRNA has 5' and 3' UTRs. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "mRNA has 5' and 3' UTRs.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "molecular-basis",
@@ -2836,7 +2836,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in molecular basis."
+    "concept": "Key concept in molecular basis."
   },
   {
     "id": "h136",
@@ -2849,7 +2849,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "XY male, XX female.",
-    "topicExplanation": "XY male, XX female. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "XY male, XX female.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "genetics",
@@ -2857,7 +2857,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in genetics."
+    "concept": "Key concept in genetics."
   },
   {
     "id": "h137",
@@ -2870,7 +2870,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Female heterogametic ZW in birds.",
-    "topicExplanation": "Female heterogametic ZW in birds. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Female heterogametic ZW in birds.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "genetics",
@@ -2878,7 +2878,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in genetics."
+    "concept": "Key concept in genetics."
   },
   {
     "id": "h138",
@@ -2891,7 +2891,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Turner = 45,X.",
-    "topicExplanation": "Turner = 45,X. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Turner = 45,X.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "genetics",
@@ -2899,7 +2899,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in genetics."
+    "concept": "Key concept in genetics."
   },
   {
     "id": "h139",
@@ -2912,7 +2912,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "Ideal: ΔmixH=0, ΔmixV=0.",
-    "topicExplanation": "Ideal: ΔmixH=0, ΔmixV=0. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Ideal: ΔmixH=0, ΔmixV=0.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "solutions",
@@ -2920,7 +2920,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in solutions."
+    "concept": "Key concept in solutions."
   },
   {
     "id": "h140",
@@ -2933,7 +2933,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Weaker A–B → positive deviation.",
-    "topicExplanation": "Weaker A–B → positive deviation. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Weaker A–B → positive deviation.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "solutions",
@@ -2941,7 +2941,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in solutions."
+    "concept": "Key concept in solutions."
   },
   {
     "id": "h141",
@@ -2954,7 +2954,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Azeotrope: liquid and vapour compositions equal.",
-    "topicExplanation": "Azeotrope: liquid and vapour compositions equal. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Azeotrope: liquid and vapour compositions equal.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "solutions",
@@ -2962,7 +2962,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in solutions."
+    "concept": "Key concept in solutions."
   },
   {
     "id": "h142",
@@ -2975,7 +2975,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Fehling's for aliphatic aldehydes.",
-    "topicExplanation": "Fehling's for aliphatic aldehydes. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Fehling's for aliphatic aldehydes.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "aldehydes-ketones",
@@ -2983,7 +2983,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in aldehydes ketones."
+    "concept": "Key concept in aldehydes ketones."
   },
   {
     "id": "h143",
@@ -2996,7 +2996,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "α-hydrogen required for aldol.",
-    "topicExplanation": "α-hydrogen required for aldol. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "α-hydrogen required for aldol.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "aldehydes-ketones",
@@ -3004,7 +3004,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in aldehydes ketones."
+    "concept": "Key concept in aldehydes ketones."
   },
   {
     "id": "h144",
@@ -3017,7 +3017,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Clemmensen: Zn-Hg/HCl reduces C=O to CH₂.",
-    "topicExplanation": "Clemmensen: Zn-Hg/HCl reduces C=O to CH₂. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Clemmensen: Zn-Hg/HCl reduces C=O to CH₂.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "aldehydes-ketones",
@@ -3025,7 +3025,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in aldehydes ketones."
+    "concept": "Key concept in aldehydes ketones."
   },
   {
     "id": "h145",
@@ -3038,7 +3038,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "P/Q=R/S for null deflection.",
-    "topicExplanation": "P/Q=R/S for null deflection. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "P/Q=R/S for null deflection.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "current-electricity",
@@ -3046,7 +3046,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in current electricity."
+    "concept": "Key concept in current electricity."
   },
   {
     "id": "h146",
@@ -3059,7 +3059,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Meter bridge is a form of Wheatstone bridge.",
-    "topicExplanation": "Meter bridge is a form of Wheatstone bridge. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Meter bridge is a form of Wheatstone bridge.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "current-electricity",
@@ -3067,7 +3067,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in current electricity."
+    "concept": "Key concept in current electricity."
   },
   {
     "id": "h147",
@@ -3080,7 +3080,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "No current through galvanometer when balanced.",
-    "topicExplanation": "No current through galvanometer when balanced. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "No current through galvanometer when balanced.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "current-electricity",
@@ -3088,7 +3088,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in current electricity."
+    "concept": "Key concept in current electricity."
   },
   {
     "id": "h148",
@@ -3101,7 +3101,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Wnet = ΔKE.",
-    "topicExplanation": "Wnet = ΔKE. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Wnet = ΔKE.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "work-energy",
@@ -3109,7 +3109,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in work energy."
+    "concept": "Key concept in work energy."
   },
   {
     "id": "h149",
@@ -3122,7 +3122,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "Closed path work by conservative force = 0.",
-    "topicExplanation": "Closed path work by conservative force = 0. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Closed path work by conservative force = 0.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "work-energy",
@@ -3130,7 +3130,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in work energy."
+    "concept": "Key concept in work energy."
   },
   {
     "id": "h150",
@@ -3143,7 +3143,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Power = watt = J/s.",
-    "topicExplanation": "Power = watt = J/s. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Power = watt = J/s.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "work-energy",
@@ -3151,7 +3151,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in work energy."
+    "concept": "Key concept in work energy."
   },
   {
     "id": "h151",
@@ -3164,7 +3164,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Mosses have protonema stage.",
-    "topicExplanation": "Mosses have protonema stage. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Mosses have protonema stage.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "plant-kingdom",
@@ -3172,7 +3172,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in plant kingdom."
+    "concept": "Key concept in plant kingdom."
   },
   {
     "id": "h152",
@@ -3185,7 +3185,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "Many ferns are homosporous; Selaginella is hetero.",
-    "topicExplanation": "Many ferns are homosporous; Selaginella is hetero. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Many ferns are homosporous; Selaginella is hetero.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "plant-kingdom",
@@ -3193,7 +3193,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in plant kingdom."
+    "concept": "Key concept in plant kingdom."
   },
   {
     "id": "h153",
@@ -3206,7 +3206,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Gymnosperm = naked seeds/ovules.",
-    "topicExplanation": "Gymnosperm = naked seeds/ovules. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Gymnosperm = naked seeds/ovules.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "plant-kingdom",
@@ -3214,7 +3214,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in plant kingdom."
+    "concept": "Key concept in plant kingdom."
   },
   {
     "id": "h154",
@@ -3227,7 +3227,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Annelids show metamerism.",
-    "topicExplanation": "Annelids show metamerism. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Annelids show metamerism.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "animal-kingdom",
@@ -3235,7 +3235,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in animal kingdom."
+    "concept": "Key concept in animal kingdom."
   },
   {
     "id": "h155",
@@ -3248,7 +3248,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Cnidoblasts/nematocysts in Cnidaria.",
-    "topicExplanation": "Cnidoblasts/nematocysts in Cnidaria. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Cnidoblasts/nematocysts in Cnidaria.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "animal-kingdom",
@@ -3256,7 +3256,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in animal kingdom."
+    "concept": "Key concept in animal kingdom."
   },
   {
     "id": "h156",
@@ -3269,7 +3269,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Apple – thalamus contributes (false fruit).",
-    "topicExplanation": "Apple – thalamus contributes (false fruit). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Apple – thalamus contributes (false fruit).",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "morphology-plants",
@@ -3277,7 +3277,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in morphology plants."
+    "concept": "Key concept in morphology plants."
   },
   {
     "id": "h157",
@@ -3290,7 +3290,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Bulliform cells in monocot leaves help rolling.",
-    "topicExplanation": "Bulliform cells in monocot leaves help rolling. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Bulliform cells in monocot leaves help rolling.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "anatomy-plants",
@@ -3298,7 +3298,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in anatomy plants."
+    "concept": "Key concept in anatomy plants."
   },
   {
     "id": "h158",
@@ -3311,7 +3311,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 3,
     "explanation": "Ribosomes lack membrane.",
-    "topicExplanation": "Ribosomes lack membrane. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Ribosomes lack membrane.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "cell-unit",
@@ -3319,7 +3319,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in cell unit."
+    "concept": "Key concept in cell unit."
   },
   {
     "id": "h159",
@@ -3332,7 +3332,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "A=T, G=C in dsDNA.",
-    "topicExplanation": "A=T, G=C in dsDNA. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "A=T, G=C in dsDNA.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "biomolecules",
@@ -3340,7 +3340,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in biomolecules."
+    "concept": "Key concept in biomolecules."
   },
   {
     "id": "h160",
@@ -3353,7 +3353,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Glycogen – animal starch.",
-    "topicExplanation": "Glycogen – animal starch. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Glycogen – animal starch.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "biomolecules",
@@ -3361,7 +3361,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in biomolecules."
+    "concept": "Key concept in biomolecules."
   },
   {
     "id": "h161",
@@ -3374,7 +3374,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "S phase = synthesis of DNA.",
-    "topicExplanation": "S phase = synthesis of DNA. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "S phase = synthesis of DNA.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "cell-cycle",
@@ -3382,7 +3382,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in cell cycle."
+    "concept": "Key concept in cell cycle."
   },
   {
     "id": "h162",
@@ -3395,7 +3395,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Water splitting at PS II.",
-    "topicExplanation": "Water splitting at PS II. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Water splitting at PS II.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "photosynthesis",
@@ -3403,7 +3403,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in photosynthesis."
+    "concept": "Key concept in photosynthesis."
   },
   {
     "id": "h163",
@@ -3416,7 +3416,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Carotenoids/xanthophylls transfer energy.",
-    "topicExplanation": "Carotenoids/xanthophylls transfer energy. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Carotenoids/xanthophylls transfer energy.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "photosynthesis",
@@ -3424,7 +3424,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in photosynthesis."
+    "concept": "Key concept in photosynthesis."
   },
   {
     "id": "h164",
@@ -3437,7 +3437,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Yeast: pyruvate → ethanol + CO₂.",
-    "topicExplanation": "Yeast: pyruvate → ethanol + CO₂. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Yeast: pyruvate → ethanol + CO₂.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "respiration-plants",
@@ -3445,7 +3445,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in respiration plants."
+    "concept": "Key concept in respiration plants."
   },
   {
     "id": "h165",
@@ -3458,7 +3458,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "LDP need day > critical length.",
-    "topicExplanation": "LDP need day > critical length. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "LDP need day > critical length.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "plant-growth",
@@ -3466,7 +3466,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in plant growth."
+    "concept": "Key concept in plant growth."
   },
   {
     "id": "h166",
@@ -3479,7 +3479,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Jejunum-ileum major absorption.",
-    "topicExplanation": "Jejunum-ileum major absorption. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Jejunum-ileum major absorption.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "digestion-absorption",
@@ -3487,7 +3487,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in digestion absorption."
+    "concept": "Key concept in digestion absorption."
   },
   {
     "id": "h167",
@@ -3500,7 +3500,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Medulla (and pons) regulate respiration.",
-    "topicExplanation": "Medulla (and pons) regulate respiration. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Medulla (and pons) regulate respiration.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "breathing",
@@ -3508,7 +3508,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in breathing."
+    "concept": "Key concept in breathing."
   },
   {
     "id": "h168",
@@ -3521,7 +3521,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "O (esp. O−) universal donor RBC.",
-    "topicExplanation": "O (esp. O−) universal donor RBC. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "O (esp. O−) universal donor RBC.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "body-fluids",
@@ -3529,7 +3529,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in body fluids."
+    "concept": "Key concept in body fluids."
   },
   {
     "id": "h169",
@@ -3542,7 +3542,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "P = atrial depolarisation.",
-    "topicExplanation": "P = atrial depolarisation. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "P = atrial depolarisation.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "body-fluids",
@@ -3550,7 +3550,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in body fluids."
+    "concept": "Key concept in body fluids."
   },
   {
     "id": "h170",
@@ -3563,7 +3563,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "JG cells secrete renin.",
-    "topicExplanation": "JG cells secrete renin. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "JG cells secrete renin.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "excretory",
@@ -3571,7 +3571,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in excretory."
+    "concept": "Key concept in excretory."
   },
   {
     "id": "h171",
@@ -3584,7 +3584,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "7 cervical vertebrae.",
-    "topicExplanation": "7 cervical vertebrae. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "7 cervical vertebrae.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "locomotion",
@@ -3592,7 +3592,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in locomotion."
+    "concept": "Key concept in locomotion."
   },
   {
     "id": "h172",
@@ -3605,7 +3605,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Corpus callosum links hemispheres.",
-    "topicExplanation": "Corpus callosum links hemispheres. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Corpus callosum links hemispheres.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "neural",
@@ -3613,7 +3613,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in neural."
+    "concept": "Key concept in neural."
   },
   {
     "id": "h173",
@@ -3626,7 +3626,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Stretch reflex – monosynaptic.",
-    "topicExplanation": "Stretch reflex – monosynaptic. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Stretch reflex – monosynaptic.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "neural",
@@ -3634,7 +3634,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in neural."
+    "concept": "Key concept in neural."
   },
   {
     "id": "h174",
@@ -3647,7 +3647,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Pancreatic endocrine islets.",
-    "topicExplanation": "Pancreatic endocrine islets. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Pancreatic endocrine islets.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "chemical-coord",
@@ -3655,7 +3655,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in chemical coord."
+    "concept": "Key concept in chemical coord."
   },
   {
     "id": "h175",
@@ -3668,7 +3668,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Blastocyst implants in endometrium.",
-    "topicExplanation": "Blastocyst implants in endometrium. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Blastocyst implants in endometrium.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "human-reproduction",
@@ -3676,7 +3676,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in human reproduction."
+    "concept": "Key concept in human reproduction."
   },
   {
     "id": "h176",
@@ -3689,7 +3689,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Oxytocin: parturition + milk ejection.",
-    "topicExplanation": "Oxytocin: parturition + milk ejection. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Oxytocin: parturition + milk ejection.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "human-reproduction",
@@ -3697,7 +3697,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in human reproduction."
+    "concept": "Key concept in human reproduction."
   },
   {
     "id": "h177",
@@ -3710,7 +3710,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Fertilisation outside body.",
-    "topicExplanation": "Fertilisation outside body. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Fertilisation outside body.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "reproductive-health",
@@ -3718,7 +3718,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in reproductive health."
+    "concept": "Key concept in reproductive health."
   },
   {
     "id": "h178",
@@ -3731,7 +3731,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "IA and IB codominant.",
-    "topicExplanation": "IA and IB codominant. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "IA and IB codominant.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "genetics",
@@ -3739,7 +3739,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in genetics."
+    "concept": "Key concept in genetics."
   },
   {
     "id": "h179",
@@ -3752,7 +3752,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Indels shift reading frame.",
-    "topicExplanation": "Indels shift reading frame. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Indels shift reading frame.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "genetics",
@@ -3760,7 +3760,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in genetics."
+    "concept": "Key concept in genetics."
   },
   {
     "id": "h180",
@@ -3773,7 +3773,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "lac operon – inducible; CAP positive regulation.",
-    "topicExplanation": "lac operon – inducible; CAP positive regulation. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "lac operon – inducible; CAP positive regulation.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "molecular-basis",
@@ -3781,7 +3781,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in molecular basis."
+    "concept": "Key concept in molecular basis."
   },
   {
     "id": "h181",
@@ -3794,7 +3794,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "~20–25k protein-coding genes.",
-    "topicExplanation": "~20–25k protein-coding genes. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "~20–25k protein-coding genes.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "molecular-basis",
@@ -3802,7 +3802,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in molecular basis."
+    "concept": "Key concept in molecular basis."
   },
   {
     "id": "h182",
@@ -3815,7 +3815,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Classic adaptive radiation.",
-    "topicExplanation": "Classic adaptive radiation. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Classic adaptive radiation.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "evolution",
@@ -3823,7 +3823,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in evolution."
+    "concept": "Key concept in evolution."
   },
   {
     "id": "h183",
@@ -3836,7 +3836,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "Homo sapiens ~1350–1450 cc.",
-    "topicExplanation": "Homo sapiens ~1350–1450 cc. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Homo sapiens ~1350–1450 cc.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "evolution",
@@ -3844,7 +3844,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in evolution."
+    "concept": "Key concept in evolution."
   },
   {
     "id": "h184",
@@ -3857,7 +3857,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Widal – typhoid (Salmonella).",
-    "topicExplanation": "Widal – typhoid (Salmonella). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Widal – typhoid (Salmonella).",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "human-health",
@@ -3865,7 +3865,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in human health."
+    "concept": "Key concept in human health."
   },
   {
     "id": "h185",
@@ -3878,7 +3878,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Opioid receptors in CNS/GI.",
-    "topicExplanation": "Opioid receptors in CNS/GI. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Opioid receptors in CNS/GI.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "human-health",
@@ -3886,7 +3886,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in human health."
+    "concept": "Key concept in human health."
   },
   {
     "id": "h186",
@@ -3899,7 +3899,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Trichoderma – fungal biocontrol.",
-    "topicExplanation": "Trichoderma – fungal biocontrol. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Trichoderma – fungal biocontrol.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "microbes",
@@ -3907,7 +3907,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in microbes."
+    "concept": "Key concept in microbes."
   },
   {
     "id": "h187",
@@ -3920,7 +3920,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Lactic acid bacteria.",
-    "topicExplanation": "Lactic acid bacteria. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Lactic acid bacteria.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "microbes",
@@ -3928,7 +3928,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in microbes."
+    "concept": "Key concept in microbes."
   },
   {
     "id": "h188",
@@ -3941,7 +3941,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Detritus = dead particulate organic matter.",
-    "topicExplanation": "Detritus = dead particulate organic matter. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Detritus = dead particulate organic matter.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "ecosystem",
@@ -3949,7 +3949,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in ecosystem."
+    "concept": "Key concept in ecosystem."
   },
   {
     "id": "h189",
@@ -3962,7 +3962,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "P cycle is sedimentary.",
-    "topicExplanation": "P cycle is sedimentary. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "P cycle is sedimentary.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "ecosystem",
@@ -3970,7 +3970,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in ecosystem."
+    "concept": "Key concept in ecosystem."
   },
   {
     "id": "h190",
@@ -3983,7 +3983,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 3,
     "explanation": "Evil Quartet = habitat loss, overexploitation, invasion, co-extinction.",
-    "topicExplanation": "Evil Quartet = habitat loss, overexploitation, invasion, co-extinction. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Evil Quartet = habitat loss, overexploitation, invasion, co-extinction.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "biodiversity",
@@ -3991,7 +3991,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in biodiversity."
+    "concept": "Key concept in biodiversity."
   },
   {
     "id": "h191",
@@ -4004,7 +4004,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "High BOD = more organic pollution.",
-    "topicExplanation": "High BOD = more organic pollution. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "High BOD = more organic pollution.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "environment-issues",
@@ -4012,7 +4012,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in environment issues."
+    "concept": "Key concept in environment issues."
   },
   {
     "id": "h192",
@@ -4025,7 +4025,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Convert pollutants to less harmful gases.",
-    "topicExplanation": "Convert pollutants to less harmful gases. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Convert pollutants to less harmful gases.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "environment-issues",
@@ -4033,7 +4033,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in environment issues."
+    "concept": "Key concept in environment issues."
   },
   {
     "id": "h193",
@@ -4046,7 +4046,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Limits extent of reaction.",
-    "topicExplanation": "Limits extent of reaction. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Limits extent of reaction.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "basic-concepts",
@@ -4054,7 +4054,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in basic concepts."
+    "concept": "Key concept in basic concepts."
   },
   {
     "id": "h194",
@@ -4067,7 +4067,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Cr: 3d⁵ 4s¹ (half-filled stability).",
-    "topicExplanation": "Cr: 3d⁵ 4s¹ (half-filled stability). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Cr: 3d⁵ 4s¹ (half-filled stability).",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "structure-atom",
@@ -4075,7 +4075,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in structure atom."
+    "concept": "Key concept in structure atom."
   },
   {
     "id": "h195",
@@ -4088,7 +4088,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "ΔSuniverse > 0 for irreversible spontaneous.",
-    "topicExplanation": "ΔSuniverse > 0 for irreversible spontaneous. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "ΔSuniverse > 0 for irreversible spontaneous.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "thermo",
@@ -4096,7 +4096,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in thermo."
+    "concept": "Key concept in thermo."
   },
   {
     "id": "h196",
@@ -4109,7 +4109,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Ostwald: α=√(Ka/C) for weak electrolytes.",
-    "topicExplanation": "Ostwald: α=√(Ka/C) for weak electrolytes. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Ostwald: α=√(Ka/C) for weak electrolytes.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "equilibrium",
@@ -4117,7 +4117,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in equilibrium."
+    "concept": "Key concept in equilibrium."
   },
   {
     "id": "h197",
@@ -4130,7 +4130,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Molality uses kg solvent – T independent.",
-    "topicExplanation": "Molality uses kg solvent – T independent. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Molality uses kg solvent – T independent.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "solutions",
@@ -4138,7 +4138,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in solutions."
+    "concept": "Key concept in solutions."
   },
   {
     "id": "h198",
@@ -4151,7 +4151,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Oxidation at anode (negative in galvanic).",
-    "topicExplanation": "Oxidation at anode (negative in galvanic). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Oxidation at anode (negative in galvanic).",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "electrochemistry",
@@ -4159,7 +4159,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in electrochemistry."
+    "concept": "Key concept in electrochemistry."
   },
   {
     "id": "h199",
@@ -4172,7 +4172,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "First order k has unit time⁻¹.",
-    "topicExplanation": "First order k has unit time⁻¹. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "First order k has unit time⁻¹.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "chemical-kinetics",
@@ -4180,7 +4180,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in chemical kinetics."
+    "concept": "Key concept in chemical kinetics."
   },
   {
     "id": "h200",
@@ -4193,7 +4193,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Enzyme–substrate usually same phase (homo).",
-    "topicExplanation": "Enzyme–substrate usually same phase (homo). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Enzyme–substrate usually same phase (homo).",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "surface-chemistry",
@@ -4201,7 +4201,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in surface chemistry."
+    "concept": "Key concept in surface chemistry."
   },
   {
     "id": "h201",
@@ -4214,7 +4214,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Moseley – atomic number.",
-    "topicExplanation": "Moseley – atomic number. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Moseley – atomic number.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "periodic",
@@ -4222,7 +4222,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in periodic."
+    "concept": "Key concept in periodic."
   },
   {
     "id": "h202",
@@ -4235,7 +4235,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Polarisation → covalent character.",
-    "topicExplanation": "Polarisation → covalent character. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Polarisation → covalent character.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "chemical-bonding",
@@ -4243,7 +4243,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in chemical bonding."
+    "concept": "Key concept in chemical bonding."
   },
   {
     "id": "h203",
@@ -4256,7 +4256,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Gypsum = CaSO₄·2H₂O.",
-    "topicExplanation": "Gypsum = CaSO₄·2H₂O. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Gypsum = CaSO₄·2H₂O.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "s-block",
@@ -4264,7 +4264,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in s block."
+    "concept": "Key concept in s block."
   },
   {
     "id": "h204",
@@ -4277,7 +4277,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Pb²⁺ stabilised by inert pair.",
-    "topicExplanation": "Pb²⁺ stabilised by inert pair. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Pb²⁺ stabilised by inert pair.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "p-block",
@@ -4285,7 +4285,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in p block."
+    "concept": "Key concept in p block."
   },
   {
     "id": "h205",
@@ -4298,7 +4298,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "O₃ allotrope of O.",
-    "topicExplanation": "O₃ allotrope of O. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "O₃ allotrope of O.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "p-block",
@@ -4306,7 +4306,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in p block."
+    "concept": "Key concept in p block."
   },
   {
     "id": "h206",
@@ -4319,7 +4319,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "4f poor shielding → contraction.",
-    "topicExplanation": "4f poor shielding → contraction. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "4f poor shielding → contraction.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "d-f-block",
@@ -4327,7 +4327,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in d f block."
+    "concept": "Key concept in d f block."
   },
   {
     "id": "h207",
@@ -4340,7 +4340,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "One d electron – d-d transition.",
-    "topicExplanation": "One d electron – d-d transition. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "One d electron – d-d transition.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "coordination",
@@ -4348,7 +4348,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in coordination."
+    "concept": "Key concept in coordination."
   },
   {
     "id": "h208",
@@ -4361,7 +4361,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "C=C or cyclic restriction.",
-    "topicExplanation": "C=C or cyclic restriction. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "C=C or cyclic restriction.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "organic-basics",
@@ -4369,7 +4369,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in organic basics."
+    "concept": "Key concept in organic basics."
   },
   {
     "id": "h209",
@@ -4382,7 +4382,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "UV halogenation – free radical.",
-    "topicExplanation": "UV halogenation – free radical. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "UV halogenation – free radical.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "hydrocarbons",
@@ -4390,7 +4390,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in hydrocarbons."
+    "concept": "Key concept in hydrocarbons."
   },
   {
     "id": "h210",
@@ -4403,7 +4403,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Terminal alkyne H is acidic.",
-    "topicExplanation": "Terminal alkyne H is acidic. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Terminal alkyne H is acidic.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "hydrocarbons",
@@ -4411,7 +4411,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in hydrocarbons."
+    "concept": "Key concept in hydrocarbons."
   },
   {
     "id": "h211",
@@ -4424,7 +4424,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Lucas: ZnCl₂/HCl – turbidity rates.",
-    "topicExplanation": "Lucas: ZnCl₂/HCl – turbidity rates. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Lucas: ZnCl₂/HCl – turbidity rates.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "alcohols-phenols",
@@ -4432,7 +4432,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in alcohols phenols."
+    "concept": "Key concept in alcohols phenols."
   },
   {
     "id": "h212",
@@ -4445,7 +4445,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "HVZ – α-halo acids.",
-    "topicExplanation": "HVZ – α-halo acids. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "HVZ – α-halo acids.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "aldehydes-ketones",
@@ -4453,7 +4453,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in aldehydes ketones."
+    "concept": "Key concept in aldehydes ketones."
   },
   {
     "id": "h213",
@@ -4466,7 +4466,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "3° amines: no carbylamine (no N–H).",
-    "topicExplanation": "3° amines: no carbylamine (no N–H). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "3° amines: no carbylamine (no N–H).",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "amines",
@@ -4474,7 +4474,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in amines."
+    "concept": "Key concept in amines."
   },
   {
     "id": "h214",
@@ -4487,7 +4487,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Amino acids as zwitterions near pI.",
-    "topicExplanation": "Amino acids as zwitterions near pI. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Amino acids as zwitterions near pI.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "biomolecules-chem",
@@ -4495,7 +4495,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in biomolecules chem."
+    "concept": "Key concept in biomolecules chem."
   },
   {
     "id": "h215",
@@ -4508,7 +4508,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "PTFE from tetrafluoroethene.",
-    "topicExplanation": "PTFE from tetrafluoroethene. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "PTFE from tetrafluoroethene.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "polymers",
@@ -4516,7 +4516,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in polymers."
+    "concept": "Key concept in polymers."
   },
   {
     "id": "h216",
@@ -4529,7 +4529,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Antacids neutralise HCl.",
-    "topicExplanation": "Antacids neutralise HCl. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Antacids neutralise HCl.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "everyday-chemistry",
@@ -4537,7 +4537,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in everyday chemistry."
+    "concept": "Key concept in everyday chemistry."
   },
   {
     "id": "h217",
@@ -4550,7 +4550,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Systematic – instrument/method correction.",
-    "topicExplanation": "Systematic – instrument/method correction. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Systematic – instrument/method correction.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "units-measurements",
@@ -4558,7 +4558,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in units measurements."
+    "concept": "Key concept in units measurements."
   },
   {
     "id": "h218",
@@ -4571,7 +4571,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "vAB = vA − vB.",
-    "topicExplanation": "vAB = vA − vB. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "vAB = vA − vB.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "motion-straight",
@@ -4579,7 +4579,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in motion straight."
+    "concept": "Key concept in motion straight."
   },
   {
     "id": "h219",
@@ -4592,7 +4592,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "a·b = ab cos90° = 0.",
-    "topicExplanation": "a·b = ab cos90° = 0. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "a·b = ab cos90° = 0.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "motion-plane",
@@ -4600,7 +4600,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in motion plane."
+    "concept": "Key concept in motion plane."
   },
   {
     "id": "h220",
@@ -4613,7 +4613,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Pseudo/fictitious forces in non-inertial frames.",
-    "topicExplanation": "Pseudo/fictitious forces in non-inertial frames. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Pseudo/fictitious forces in non-inertial frames.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "laws-motion",
@@ -4621,7 +4621,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in laws motion."
+    "concept": "Key concept in laws motion."
   },
   {
     "id": "h221",
@@ -4634,7 +4634,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Centripetal is toward centre; centrifugal is pseudo in rotating frame.",
-    "topicExplanation": "Centripetal is toward centre; centrifugal is pseudo in rotating frame. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Centripetal is toward centre; centrifugal is pseudo in rotating frame.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "laws-motion",
@@ -4642,7 +4642,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in laws motion."
+    "concept": "Key concept in laws motion."
   },
   {
     "id": "h222",
@@ -4655,7 +4655,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "P=F·v → [MLT⁻²][LT⁻¹]=[ML²T⁻³].",
-    "topicExplanation": "P=F·v → [MLT⁻²][LT⁻¹]=[ML²T⁻³]. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "P=F·v → [MLT⁻²][LT⁻¹]=[ML²T⁻³].",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "work-energy",
@@ -4663,7 +4663,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in work energy."
+    "concept": "Key concept in work energy."
   },
   {
     "id": "h223",
@@ -4676,7 +4676,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "τ = Iα.",
-    "topicExplanation": "τ = Iα. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "τ = Iα.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "rotational",
@@ -4684,7 +4684,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in rotational."
+    "concept": "Key concept in rotational."
   },
   {
     "id": "h224",
@@ -4697,7 +4697,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Pure rolling may need static friction for acceleration.",
-    "topicExplanation": "Pure rolling may need static friction for acceleration. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Pure rolling may need static friction for acceleration.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "rotational",
@@ -4705,7 +4705,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in rotational."
+    "concept": "Key concept in rotational."
   },
   {
     "id": "h225",
@@ -4718,7 +4718,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "g varies with height, depth, latitude.",
-    "topicExplanation": "g varies with height, depth, latitude. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "g varies with height, depth, latitude.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "gravitation",
@@ -4726,7 +4726,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in gravitation."
+    "concept": "Key concept in gravitation."
   },
   {
     "id": "h226",
@@ -4739,7 +4739,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Y = longitudinal stress/strain.",
-    "topicExplanation": "Y = longitudinal stress/strain. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Y = longitudinal stress/strain.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "mechanical-solids",
@@ -4747,7 +4747,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in mechanical solids."
+    "concept": "Key concept in mechanical solids."
   },
   {
     "id": "h227",
@@ -4760,7 +4760,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "η in Pa·s.",
-    "topicExplanation": "η in Pa·s. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "η in Pa·s.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "mechanical-fluids",
@@ -4768,7 +4768,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in mechanical fluids."
+    "concept": "Key concept in mechanical fluids."
   },
   {
     "id": "h228",
@@ -4781,7 +4781,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "γapp = γreal − γvessel.",
-    "topicExplanation": "γapp = γreal − γvessel. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "γapp = γreal − γvessel.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "thermal-properties",
@@ -4789,7 +4789,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in thermal properties."
+    "concept": "Key concept in thermal properties."
   },
   {
     "id": "h229",
@@ -4802,7 +4802,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "ΔQ = ΔU + W.",
-    "topicExplanation": "ΔQ = ΔU + W. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "ΔQ = ΔU + W.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "thermodynamics-phy",
@@ -4810,7 +4810,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in thermodynamics phy."
+    "concept": "Key concept in thermodynamics phy."
   },
   {
     "id": "h230",
@@ -4823,7 +4823,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "0 K = −273.15°C.",
-    "topicExplanation": "0 K = −273.15°C. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "0 K = −273.15°C.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "kinetic-theory",
@@ -4831,7 +4831,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in kinetic theory."
+    "concept": "Key concept in kinetic theory."
   },
   {
     "id": "h231",
@@ -4844,7 +4844,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "E = ½ k A² ∝ A².",
-    "topicExplanation": "E = ½ k A² ∝ A². Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "E = ½ k A² ∝ A².",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "oscillations",
@@ -4852,7 +4852,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in oscillations."
+    "concept": "Key concept in oscillations."
   },
   {
     "id": "h232",
@@ -4865,7 +4865,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Beat freq = difference of frequencies.",
-    "topicExplanation": "Beat freq = difference of frequencies. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Beat freq = difference of frequencies.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "waves",
@@ -4873,7 +4873,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in waves."
+    "concept": "Key concept in waves."
   },
   {
     "id": "h233",
@@ -4886,7 +4886,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "E=σ/(2ε₀) independent of r.",
-    "topicExplanation": "E=σ/(2ε₀) independent of r. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "E=σ/(2ε₀) independent of r.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "electric-charges",
@@ -4894,7 +4894,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in electric charges."
+    "concept": "Key concept in electric charges."
   },
   {
     "id": "h234",
@@ -4907,7 +4907,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "τ = p × E.",
-    "topicExplanation": "τ = p × E. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "τ = p × E.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "electric-charges",
@@ -4915,7 +4915,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in electric charges."
+    "concept": "Key concept in electric charges."
   },
   {
     "id": "h235",
@@ -4928,7 +4928,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "ΔV=0 ⇒ W=qΔV=0.",
-    "topicExplanation": "ΔV=0 ⇒ W=qΔV=0. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "ΔV=0 ⇒ W=qΔV=0.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "electrostatics",
@@ -4936,7 +4936,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in electrostatics."
+    "concept": "Key concept in electrostatics."
   },
   {
     "id": "h236",
@@ -4949,7 +4949,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "K = E₀/E in dielectric.",
-    "topicExplanation": "K = E₀/E in dielectric. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "K = E₀/E in dielectric.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "electrostatics",
@@ -4957,7 +4957,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in electrostatics."
+    "concept": "Key concept in electrostatics."
   },
   {
     "id": "h237",
@@ -4970,7 +4970,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Ohmic conductors: V=IR.",
-    "topicExplanation": "Ohmic conductors: V=IR. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Ohmic conductors: V=IR.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "current-electricity",
@@ -4978,7 +4978,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in current electricity."
+    "concept": "Key concept in current electricity."
   },
   {
     "id": "h238",
@@ -4991,7 +4991,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Metal resistivity rises with T.",
-    "topicExplanation": "Metal resistivity rises with T. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Metal resistivity rises with T.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "current-electricity",
@@ -4999,7 +4999,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in current electricity."
+    "concept": "Key concept in current electricity."
   },
   {
     "id": "h239",
@@ -5012,7 +5012,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "dB from Idl.",
-    "topicExplanation": "dB from Idl. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "dB from Idl.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "moving-charges",
@@ -5020,7 +5020,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in moving charges."
+    "concept": "Key concept in moving charges."
   },
   {
     "id": "h240",
@@ -5033,7 +5033,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "∮B·dl = μ₀ I_enc.",
-    "topicExplanation": "∮B·dl = μ₀ I_enc. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "∮B·dl = μ₀ I_enc.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "moving-charges",
@@ -5041,7 +5041,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in moving charges."
+    "concept": "Key concept in moving charges."
   },
   {
     "id": "h241",
@@ -5054,7 +5054,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "M = m × 2l.",
-    "topicExplanation": "M = m × 2l. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "M = m × 2l.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "magnetism-matter",
@@ -5062,7 +5062,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in magnetism matter."
+    "concept": "Key concept in magnetism matter."
   },
   {
     "id": "h242",
@@ -5075,7 +5075,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Direction opposing cause.",
-    "topicExplanation": "Direction opposing cause. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Direction opposing cause.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "emi",
@@ -5083,7 +5083,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in emi."
+    "concept": "Key concept in emi."
   },
   {
     "id": "h243",
@@ -5096,7 +5096,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "L in henry.",
-    "topicExplanation": "L in henry. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "L in henry.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "emi",
@@ -5104,7 +5104,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in emi."
+    "concept": "Key concept in emi."
   },
   {
     "id": "h244",
@@ -5117,7 +5117,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "VsIs = VpIp (ideal).",
-    "topicExplanation": "VsIs = VpIp (ideal). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "VsIs = VpIp (ideal).",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "ac",
@@ -5125,7 +5125,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in ac."
+    "concept": "Key concept in ac."
   },
   {
     "id": "h245",
@@ -5138,7 +5138,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Vrms = V0/√2.",
-    "topicExplanation": "Vrms = V0/√2. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Vrms = V0/√2.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "ac",
@@ -5146,7 +5146,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in ac."
+    "concept": "Key concept in ac."
   },
   {
     "id": "h246",
@@ -5159,7 +5159,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Id = ε₀ dΦE/dt.",
-    "topicExplanation": "Id = ε₀ dΦE/dt. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Id = ε₀ dΦE/dt.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "em-waves",
@@ -5167,7 +5167,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in em waves."
+    "concept": "Key concept in em waves."
   },
   {
     "id": "h247",
@@ -5180,7 +5180,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "1/v+1/u=1/f (sign convention).",
-    "topicExplanation": "1/v+1/u=1/f (sign convention). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "1/v+1/u=1/f (sign convention).",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "optics",
@@ -5188,7 +5188,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in optics."
+    "concept": "Key concept in optics."
   },
   {
     "id": "h248",
@@ -5201,7 +5201,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "n1 sini = n2 sinr.",
-    "topicExplanation": "n1 sini = n2 sinr. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "n1 sini = n2 sinr.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "optics",
@@ -5209,7 +5209,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in optics."
+    "concept": "Key concept in optics."
   },
   {
     "id": "h249",
@@ -5222,7 +5222,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "m = 1 + D/f for image at D.",
-    "topicExplanation": "m = 1 + D/f for image at D. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "m = 1 + D/f for image at D.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "optics",
@@ -5230,7 +5230,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in optics."
+    "concept": "Key concept in optics."
   },
   {
     "id": "h250",
@@ -5243,7 +5243,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Secondary wavelets construct new wavefront.",
-    "topicExplanation": "Secondary wavelets construct new wavefront. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Secondary wavelets construct new wavefront.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "wave-optics",
@@ -5251,7 +5251,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in wave optics."
+    "concept": "Key concept in wave optics."
   },
   {
     "id": "h251",
@@ -5264,7 +5264,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Only transverse waves polarise.",
-    "topicExplanation": "Only transverse waves polarise. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Only transverse waves polarise.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "wave-optics",
@@ -5272,7 +5272,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in wave optics."
+    "concept": "Key concept in wave optics."
   },
   {
     "id": "h252",
@@ -5285,7 +5285,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "λ=h/p.",
-    "topicExplanation": "λ=h/p. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "λ=h/p.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "dual-nature",
@@ -5293,7 +5293,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in dual nature."
+    "concept": "Key concept in dual nature."
   },
   {
     "id": "h253",
@@ -5306,7 +5306,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Classical radiation → unstable atom.",
-    "topicExplanation": "Classical radiation → unstable atom. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Classical radiation → unstable atom.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "atoms",
@@ -5314,7 +5314,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in atoms."
+    "concept": "Key concept in atoms."
   },
   {
     "id": "h254",
@@ -5327,7 +5327,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Balmer – visible region.",
-    "topicExplanation": "Balmer – visible region. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Balmer – visible region.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "atoms",
@@ -5335,7 +5335,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in atoms."
+    "concept": "Key concept in atoms."
   },
   {
     "id": "h255",
@@ -5348,7 +5348,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Most stable around Fe-56.",
-    "topicExplanation": "Most stable around Fe-56. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Most stable around Fe-56.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "nuclei",
@@ -5356,7 +5356,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in nuclei."
+    "concept": "Key concept in nuclei."
   },
   {
     "id": "h256",
@@ -5369,7 +5369,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Isotopes: same atomic number.",
-    "topicExplanation": "Isotopes: same atomic number. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Isotopes: same atomic number.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "nuclei",
@@ -5377,7 +5377,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in nuclei."
+    "concept": "Key concept in nuclei."
   },
   {
     "id": "h257",
@@ -5390,7 +5390,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Donor doped → electrons majority.",
-    "topicExplanation": "Donor doped → electrons majority. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Donor doped → electrons majority.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "semiconductors",
@@ -5398,7 +5398,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in semiconductors."
+    "concept": "Key concept in semiconductors."
   },
   {
     "id": "h258",
@@ -5411,7 +5411,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Zener – voltage regulator.",
-    "topicExplanation": "Zener – voltage regulator. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Zener – voltage regulator.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "semiconductors",
@@ -5419,7 +5419,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in semiconductors."
+    "concept": "Key concept in semiconductors."
   },
   {
     "id": "h259",
@@ -5432,7 +5432,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "NAND (and NOR) are universal.",
-    "topicExplanation": "NAND (and NOR) are universal. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "NAND (and NOR) are universal.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "semiconductors",
@@ -5440,7 +5440,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in semiconductors."
+    "concept": "Key concept in semiconductors."
   },
   {
     "id": "hx260",
@@ -5453,7 +5453,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Convert pollutants to less harmful gases.",
-    "topicExplanation": "Convert pollutants to less harmful gases. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Convert pollutants to less harmful gases.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "environment-issues",
@@ -5461,7 +5461,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in environment issues."
+    "concept": "Key concept in environment issues."
   },
   {
     "id": "hx261",
@@ -5474,7 +5474,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Limits extent of reaction.",
-    "topicExplanation": "Limits extent of reaction. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Limits extent of reaction.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "basic-concepts",
@@ -5482,7 +5482,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in basic concepts."
+    "concept": "Key concept in basic concepts."
   },
   {
     "id": "hx262",
@@ -5495,7 +5495,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Cr: 3d⁵ 4s¹ (half-filled stability).",
-    "topicExplanation": "Cr: 3d⁵ 4s¹ (half-filled stability). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Cr: 3d⁵ 4s¹ (half-filled stability).",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "structure-atom",
@@ -5503,7 +5503,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in structure atom."
+    "concept": "Key concept in structure atom."
   },
   {
     "id": "hx263",
@@ -5516,7 +5516,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "ΔSuniverse > 0 for irreversible spontaneous.",
-    "topicExplanation": "ΔSuniverse > 0 for irreversible spontaneous. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "ΔSuniverse > 0 for irreversible spontaneous.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "thermo",
@@ -5524,7 +5524,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in thermo."
+    "concept": "Key concept in thermo."
   },
   {
     "id": "hx264",
@@ -5537,7 +5537,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Ostwald: α=√(Ka/C) for weak electrolytes.",
-    "topicExplanation": "Ostwald: α=√(Ka/C) for weak electrolytes. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Ostwald: α=√(Ka/C) for weak electrolytes.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "equilibrium",
@@ -5545,7 +5545,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in equilibrium."
+    "concept": "Key concept in equilibrium."
   },
   {
     "id": "hx265",
@@ -5558,7 +5558,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Molality uses kg solvent – T independent.",
-    "topicExplanation": "Molality uses kg solvent – T independent. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Molality uses kg solvent – T independent.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "solutions",
@@ -5566,7 +5566,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in solutions."
+    "concept": "Key concept in solutions."
   },
   {
     "id": "hx266",
@@ -5579,7 +5579,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Oxidation at anode (negative in galvanic).",
-    "topicExplanation": "Oxidation at anode (negative in galvanic). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Oxidation at anode (negative in galvanic).",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "electrochemistry",
@@ -5587,7 +5587,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in electrochemistry."
+    "concept": "Key concept in electrochemistry."
   },
   {
     "id": "hx267",
@@ -5600,7 +5600,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "First order k has unit time⁻¹.",
-    "topicExplanation": "First order k has unit time⁻¹. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "First order k has unit time⁻¹.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "chemical-kinetics",
@@ -5608,7 +5608,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in chemical kinetics."
+    "concept": "Key concept in chemical kinetics."
   },
   {
     "id": "hx268",
@@ -5621,7 +5621,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Enzyme–substrate usually same phase (homo).",
-    "topicExplanation": "Enzyme–substrate usually same phase (homo). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Enzyme–substrate usually same phase (homo).",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "surface-chemistry",
@@ -5629,7 +5629,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in surface chemistry."
+    "concept": "Key concept in surface chemistry."
   },
   {
     "id": "hx269",
@@ -5642,7 +5642,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Moseley – atomic number.",
-    "topicExplanation": "Moseley – atomic number. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Moseley – atomic number.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "periodic",
@@ -5650,7 +5650,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in periodic."
+    "concept": "Key concept in periodic."
   },
   {
     "id": "hx270",
@@ -5663,7 +5663,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Polarisation → covalent character.",
-    "topicExplanation": "Polarisation → covalent character. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Polarisation → covalent character.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "chemical-bonding",
@@ -5671,7 +5671,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in chemical bonding."
+    "concept": "Key concept in chemical bonding."
   },
   {
     "id": "hx271",
@@ -5684,7 +5684,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Gypsum = CaSO₄·2H₂O.",
-    "topicExplanation": "Gypsum = CaSO₄·2H₂O. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Gypsum = CaSO₄·2H₂O.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "s-block",
@@ -5692,7 +5692,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in s block."
+    "concept": "Key concept in s block."
   },
   {
     "id": "hx272",
@@ -5705,7 +5705,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Pb²⁺ stabilised by inert pair.",
-    "topicExplanation": "Pb²⁺ stabilised by inert pair. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Pb²⁺ stabilised by inert pair.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "p-block",
@@ -5713,7 +5713,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in p block."
+    "concept": "Key concept in p block."
   },
   {
     "id": "hx273",
@@ -5726,7 +5726,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "O₃ allotrope of O.",
-    "topicExplanation": "O₃ allotrope of O. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "O₃ allotrope of O.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "p-block",
@@ -5734,7 +5734,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in p block."
+    "concept": "Key concept in p block."
   },
   {
     "id": "hx274",
@@ -5747,7 +5747,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "4f poor shielding → contraction.",
-    "topicExplanation": "4f poor shielding → contraction. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "4f poor shielding → contraction.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "d-f-block",
@@ -5755,7 +5755,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in d f block."
+    "concept": "Key concept in d f block."
   },
   {
     "id": "hx275",
@@ -5768,7 +5768,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "One d electron – d-d transition.",
-    "topicExplanation": "One d electron – d-d transition. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "One d electron – d-d transition.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "coordination",
@@ -5776,7 +5776,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in coordination."
+    "concept": "Key concept in coordination."
   },
   {
     "id": "hx276",
@@ -5789,7 +5789,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "C=C or cyclic restriction.",
-    "topicExplanation": "C=C or cyclic restriction. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "C=C or cyclic restriction.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "organic-basics",
@@ -5797,7 +5797,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in organic basics."
+    "concept": "Key concept in organic basics."
   },
   {
     "id": "hx277",
@@ -5810,7 +5810,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "UV halogenation – free radical.",
-    "topicExplanation": "UV halogenation – free radical. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "UV halogenation – free radical.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "hydrocarbons",
@@ -5818,7 +5818,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in hydrocarbons."
+    "concept": "Key concept in hydrocarbons."
   },
   {
     "id": "hx278",
@@ -5831,7 +5831,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Terminal alkyne H is acidic.",
-    "topicExplanation": "Terminal alkyne H is acidic. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Terminal alkyne H is acidic.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "hydrocarbons",
@@ -5839,7 +5839,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in hydrocarbons."
+    "concept": "Key concept in hydrocarbons."
   },
   {
     "id": "hx279",
@@ -5852,7 +5852,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Lucas: ZnCl₂/HCl – turbidity rates.",
-    "topicExplanation": "Lucas: ZnCl₂/HCl – turbidity rates. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Lucas: ZnCl₂/HCl – turbidity rates.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "alcohols-phenols",
@@ -5860,7 +5860,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in alcohols phenols."
+    "concept": "Key concept in alcohols phenols."
   },
   {
     "id": "hx280",
@@ -5873,7 +5873,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "HVZ – α-halo acids.",
-    "topicExplanation": "HVZ – α-halo acids. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "HVZ – α-halo acids.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "aldehydes-ketones",
@@ -5881,7 +5881,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in aldehydes ketones."
+    "concept": "Key concept in aldehydes ketones."
   },
   {
     "id": "hx281",
@@ -5894,7 +5894,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "3° amines: no carbylamine (no N–H).",
-    "topicExplanation": "3° amines: no carbylamine (no N–H). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "3° amines: no carbylamine (no N–H).",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "amines",
@@ -5902,7 +5902,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in amines."
+    "concept": "Key concept in amines."
   },
   {
     "id": "hx282",
@@ -5915,7 +5915,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Amino acids as zwitterions near pI.",
-    "topicExplanation": "Amino acids as zwitterions near pI. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Amino acids as zwitterions near pI.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "biomolecules-chem",
@@ -5923,7 +5923,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in biomolecules chem."
+    "concept": "Key concept in biomolecules chem."
   },
   {
     "id": "hx283",
@@ -5936,7 +5936,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "PTFE from tetrafluoroethene.",
-    "topicExplanation": "PTFE from tetrafluoroethene. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "PTFE from tetrafluoroethene.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "polymers",
@@ -5944,7 +5944,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in polymers."
+    "concept": "Key concept in polymers."
   },
   {
     "id": "hx284",
@@ -5957,7 +5957,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Antacids neutralise HCl.",
-    "topicExplanation": "Antacids neutralise HCl. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Antacids neutralise HCl.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "everyday-chemistry",
@@ -5965,7 +5965,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in everyday chemistry."
+    "concept": "Key concept in everyday chemistry."
   },
   {
     "id": "hx285",
@@ -5978,7 +5978,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Systematic – instrument/method correction.",
-    "topicExplanation": "Systematic – instrument/method correction. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Systematic – instrument/method correction.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "units-measurements",
@@ -5986,7 +5986,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in units measurements."
+    "concept": "Key concept in units measurements."
   },
   {
     "id": "hx286",
@@ -5999,7 +5999,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "vAB = vA − vB.",
-    "topicExplanation": "vAB = vA − vB. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "vAB = vA − vB.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "motion-straight",
@@ -6007,7 +6007,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in motion straight."
+    "concept": "Key concept in motion straight."
   },
   {
     "id": "hx287",
@@ -6020,7 +6020,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "a·b = ab cos90° = 0.",
-    "topicExplanation": "a·b = ab cos90° = 0. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "a·b = ab cos90° = 0.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "motion-plane",
@@ -6028,7 +6028,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in motion plane."
+    "concept": "Key concept in motion plane."
   },
   {
     "id": "hx288",
@@ -6041,7 +6041,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Pseudo/fictitious forces in non-inertial frames.",
-    "topicExplanation": "Pseudo/fictitious forces in non-inertial frames. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Pseudo/fictitious forces in non-inertial frames.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "laws-motion",
@@ -6049,7 +6049,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in laws motion."
+    "concept": "Key concept in laws motion."
   },
   {
     "id": "hx289",
@@ -6062,7 +6062,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Centripetal is toward centre; centrifugal is pseudo in rotating frame.",
-    "topicExplanation": "Centripetal is toward centre; centrifugal is pseudo in rotating frame. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Centripetal is toward centre; centrifugal is pseudo in rotating frame.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "laws-motion",
@@ -6070,7 +6070,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in laws motion."
+    "concept": "Key concept in laws motion."
   },
   {
     "id": "hx290",
@@ -6083,7 +6083,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "P=F·v → [MLT⁻²][LT⁻¹]=[ML²T⁻³].",
-    "topicExplanation": "P=F·v → [MLT⁻²][LT⁻¹]=[ML²T⁻³]. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "P=F·v → [MLT⁻²][LT⁻¹]=[ML²T⁻³].",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "work-energy",
@@ -6091,7 +6091,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in work energy."
+    "concept": "Key concept in work energy."
   },
   {
     "id": "hx291",
@@ -6104,7 +6104,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "τ = Iα.",
-    "topicExplanation": "τ = Iα. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "τ = Iα.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "rotational",
@@ -6112,7 +6112,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in rotational."
+    "concept": "Key concept in rotational."
   },
   {
     "id": "hx292",
@@ -6125,7 +6125,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Pure rolling may need static friction for acceleration.",
-    "topicExplanation": "Pure rolling may need static friction for acceleration. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Pure rolling may need static friction for acceleration.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "rotational",
@@ -6133,7 +6133,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in rotational."
+    "concept": "Key concept in rotational."
   },
   {
     "id": "hx293",
@@ -6146,7 +6146,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "g varies with height, depth, latitude.",
-    "topicExplanation": "g varies with height, depth, latitude. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "g varies with height, depth, latitude.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "gravitation",
@@ -6154,7 +6154,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in gravitation."
+    "concept": "Key concept in gravitation."
   },
   {
     "id": "hx294",
@@ -6167,7 +6167,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Y = longitudinal stress/strain.",
-    "topicExplanation": "Y = longitudinal stress/strain. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Y = longitudinal stress/strain.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "mechanical-solids",
@@ -6175,7 +6175,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in mechanical solids."
+    "concept": "Key concept in mechanical solids."
   },
   {
     "id": "hx295",
@@ -6188,7 +6188,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "η in Pa·s.",
-    "topicExplanation": "η in Pa·s. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "η in Pa·s.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "mechanical-fluids",
@@ -6196,7 +6196,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in mechanical fluids."
+    "concept": "Key concept in mechanical fluids."
   },
   {
     "id": "hx296",
@@ -6209,7 +6209,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "γapp = γreal − γvessel.",
-    "topicExplanation": "γapp = γreal − γvessel. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "γapp = γreal − γvessel.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "thermal-properties",
@@ -6217,7 +6217,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in thermal properties."
+    "concept": "Key concept in thermal properties."
   },
   {
     "id": "hx297",
@@ -6230,7 +6230,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "ΔQ = ΔU + W.",
-    "topicExplanation": "ΔQ = ΔU + W. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "ΔQ = ΔU + W.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "thermodynamics-phy",
@@ -6238,7 +6238,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in thermodynamics phy."
+    "concept": "Key concept in thermodynamics phy."
   },
   {
     "id": "hx298",
@@ -6251,7 +6251,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "0 K = −273.15°C.",
-    "topicExplanation": "0 K = −273.15°C. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "0 K = −273.15°C.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "kinetic-theory",
@@ -6259,7 +6259,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in kinetic theory."
+    "concept": "Key concept in kinetic theory."
   },
   {
     "id": "hx299",
@@ -6272,7 +6272,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "E = ½ k A² ∝ A².",
-    "topicExplanation": "E = ½ k A² ∝ A². Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "E = ½ k A² ∝ A².",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "oscillations",
@@ -6280,7 +6280,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in oscillations."
+    "concept": "Key concept in oscillations."
   },
   {
     "id": "hx300",
@@ -6293,7 +6293,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Beat freq = difference of frequencies.",
-    "topicExplanation": "Beat freq = difference of frequencies. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Beat freq = difference of frequencies.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "waves",
@@ -6301,7 +6301,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in waves."
+    "concept": "Key concept in waves."
   },
   {
     "id": "hx301",
@@ -6314,7 +6314,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "E=σ/(2ε₀) independent of r.",
-    "topicExplanation": "E=σ/(2ε₀) independent of r. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "E=σ/(2ε₀) independent of r.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "electric-charges",
@@ -6322,7 +6322,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in electric charges."
+    "concept": "Key concept in electric charges."
   },
   {
     "id": "hx302",
@@ -6335,7 +6335,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "τ = p × E.",
-    "topicExplanation": "τ = p × E. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "τ = p × E.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "electric-charges",
@@ -6343,7 +6343,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in electric charges."
+    "concept": "Key concept in electric charges."
   },
   {
     "id": "hx303",
@@ -6356,7 +6356,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "ΔV=0 ⇒ W=qΔV=0.",
-    "topicExplanation": "ΔV=0 ⇒ W=qΔV=0. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "ΔV=0 ⇒ W=qΔV=0.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "electrostatics",
@@ -6364,7 +6364,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in electrostatics."
+    "concept": "Key concept in electrostatics."
   },
   {
     "id": "hx304",
@@ -6377,7 +6377,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "K = E₀/E in dielectric.",
-    "topicExplanation": "K = E₀/E in dielectric. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "K = E₀/E in dielectric.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "electrostatics",
@@ -6385,7 +6385,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in electrostatics."
+    "concept": "Key concept in electrostatics."
   },
   {
     "id": "hx305",
@@ -6398,7 +6398,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Ohmic conductors: V=IR.",
-    "topicExplanation": "Ohmic conductors: V=IR. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Ohmic conductors: V=IR.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "current-electricity",
@@ -6406,7 +6406,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in current electricity."
+    "concept": "Key concept in current electricity."
   },
   {
     "id": "hx306",
@@ -6419,7 +6419,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Metal resistivity rises with T.",
-    "topicExplanation": "Metal resistivity rises with T. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Metal resistivity rises with T.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "current-electricity",
@@ -6427,7 +6427,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in current electricity."
+    "concept": "Key concept in current electricity."
   },
   {
     "id": "hx307",
@@ -6440,7 +6440,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "dB from Idl.",
-    "topicExplanation": "dB from Idl. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "dB from Idl.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "moving-charges",
@@ -6448,7 +6448,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in moving charges."
+    "concept": "Key concept in moving charges."
   },
   {
     "id": "hx308",
@@ -6461,7 +6461,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "∮B·dl = μ₀ I_enc.",
-    "topicExplanation": "∮B·dl = μ₀ I_enc. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "∮B·dl = μ₀ I_enc.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "moving-charges",
@@ -6469,7 +6469,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in moving charges."
+    "concept": "Key concept in moving charges."
   },
   {
     "id": "hx309",
@@ -6482,7 +6482,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "M = m × 2l.",
-    "topicExplanation": "M = m × 2l. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "M = m × 2l.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "magnetism-matter",
@@ -6490,7 +6490,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in magnetism matter."
+    "concept": "Key concept in magnetism matter."
   },
   {
     "id": "hx310",
@@ -6503,7 +6503,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Direction opposing cause.",
-    "topicExplanation": "Direction opposing cause. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Direction opposing cause.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "emi",
@@ -6511,7 +6511,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in emi."
+    "concept": "Key concept in emi."
   },
   {
     "id": "hx311",
@@ -6524,7 +6524,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "L in henry.",
-    "topicExplanation": "L in henry. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "L in henry.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "emi",
@@ -6532,7 +6532,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in emi."
+    "concept": "Key concept in emi."
   },
   {
     "id": "hx312",
@@ -6545,7 +6545,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "VsIs = VpIp (ideal).",
-    "topicExplanation": "VsIs = VpIp (ideal). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "VsIs = VpIp (ideal).",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "ac",
@@ -6553,7 +6553,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in ac."
+    "concept": "Key concept in ac."
   },
   {
     "id": "hx313",
@@ -6566,7 +6566,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Vrms = V0/√2.",
-    "topicExplanation": "Vrms = V0/√2. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Vrms = V0/√2.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "ac",
@@ -6574,7 +6574,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in ac."
+    "concept": "Key concept in ac."
   },
   {
     "id": "hx314",
@@ -6587,7 +6587,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Id = ε₀ dΦE/dt.",
-    "topicExplanation": "Id = ε₀ dΦE/dt. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Id = ε₀ dΦE/dt.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "em-waves",
@@ -6595,7 +6595,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in em waves."
+    "concept": "Key concept in em waves."
   },
   {
     "id": "hx315",
@@ -6608,7 +6608,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "1/v+1/u=1/f (sign convention).",
-    "topicExplanation": "1/v+1/u=1/f (sign convention). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "1/v+1/u=1/f (sign convention).",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "optics",
@@ -6616,7 +6616,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in optics."
+    "concept": "Key concept in optics."
   },
   {
     "id": "hx316",
@@ -6629,7 +6629,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "n1 sini = n2 sinr.",
-    "topicExplanation": "n1 sini = n2 sinr. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "n1 sini = n2 sinr.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "optics",
@@ -6637,7 +6637,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in optics."
+    "concept": "Key concept in optics."
   },
   {
     "id": "hx317",
@@ -6650,7 +6650,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "m = 1 + D/f for image at D.",
-    "topicExplanation": "m = 1 + D/f for image at D. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "m = 1 + D/f for image at D.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "optics",
@@ -6658,7 +6658,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in optics."
+    "concept": "Key concept in optics."
   },
   {
     "id": "hx318",
@@ -6671,7 +6671,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Secondary wavelets construct new wavefront.",
-    "topicExplanation": "Secondary wavelets construct new wavefront. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Secondary wavelets construct new wavefront.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "wave-optics",
@@ -6679,7 +6679,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in wave optics."
+    "concept": "Key concept in wave optics."
   },
   {
     "id": "hx319",
@@ -6692,7 +6692,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Only transverse waves polarise.",
-    "topicExplanation": "Only transverse waves polarise. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Only transverse waves polarise.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "wave-optics",
@@ -6700,7 +6700,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in wave optics."
+    "concept": "Key concept in wave optics."
   },
   {
     "id": "hx320",
@@ -6713,7 +6713,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "λ=h/p.",
-    "topicExplanation": "λ=h/p. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "λ=h/p.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "dual-nature",
@@ -6721,7 +6721,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in dual nature."
+    "concept": "Key concept in dual nature."
   },
   {
     "id": "hx321",
@@ -6734,7 +6734,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Classical radiation → unstable atom.",
-    "topicExplanation": "Classical radiation → unstable atom. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Classical radiation → unstable atom.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "atoms",
@@ -6742,7 +6742,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in atoms."
+    "concept": "Key concept in atoms."
   },
   {
     "id": "hx322",
@@ -6755,7 +6755,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Balmer – visible region.",
-    "topicExplanation": "Balmer – visible region. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Balmer – visible region.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "atoms",
@@ -6763,7 +6763,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in atoms."
+    "concept": "Key concept in atoms."
   },
   {
     "id": "hx323",
@@ -6776,7 +6776,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Most stable around Fe-56.",
-    "topicExplanation": "Most stable around Fe-56. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Most stable around Fe-56.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "nuclei",
@@ -6784,7 +6784,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in nuclei."
+    "concept": "Key concept in nuclei."
   },
   {
     "id": "hx324",
@@ -6797,7 +6797,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Isotopes: same atomic number.",
-    "topicExplanation": "Isotopes: same atomic number. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Isotopes: same atomic number.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "nuclei",
@@ -6805,7 +6805,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in nuclei."
+    "concept": "Key concept in nuclei."
   },
   {
     "id": "hx325",
@@ -6818,7 +6818,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Donor doped → electrons majority.",
-    "topicExplanation": "Donor doped → electrons majority. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Donor doped → electrons majority.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "semiconductors",
@@ -6826,7 +6826,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in semiconductors."
+    "concept": "Key concept in semiconductors."
   },
   {
     "id": "hx326",
@@ -6839,7 +6839,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Zener – voltage regulator.",
-    "topicExplanation": "Zener – voltage regulator. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Zener – voltage regulator.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "semiconductors",
@@ -6847,7 +6847,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in semiconductors."
+    "concept": "Key concept in semiconductors."
   },
   {
     "id": "hx327",
@@ -6860,7 +6860,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "NAND (and NOR) are universal.",
-    "topicExplanation": "NAND (and NOR) are universal. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "NAND (and NOR) are universal.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "semiconductors",
@@ -6868,7 +6868,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in semiconductors."
+    "concept": "Key concept in semiconductors."
   },
   {
     "id": "hx328",
@@ -6881,7 +6881,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Mosses have protonema stage.",
-    "topicExplanation": "Mosses have protonema stage. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Mosses have protonema stage.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "plant-kingdom",
@@ -6889,7 +6889,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in plant kingdom."
+    "concept": "Key concept in plant kingdom."
   },
   {
     "id": "hx329",
@@ -6902,7 +6902,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "Many ferns are homosporous; Selaginella is hetero.",
-    "topicExplanation": "Many ferns are homosporous; Selaginella is hetero. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Many ferns are homosporous; Selaginella is hetero.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "plant-kingdom",
@@ -6910,7 +6910,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in plant kingdom."
+    "concept": "Key concept in plant kingdom."
   },
   {
     "id": "hx330",
@@ -6923,7 +6923,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Gymnosperm = naked seeds/ovules.",
-    "topicExplanation": "Gymnosperm = naked seeds/ovules. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Gymnosperm = naked seeds/ovules.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "plant-kingdom",
@@ -6931,7 +6931,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in plant kingdom."
+    "concept": "Key concept in plant kingdom."
   },
   {
     "id": "hx331",
@@ -6944,7 +6944,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Annelids show metamerism.",
-    "topicExplanation": "Annelids show metamerism. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Annelids show metamerism.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "animal-kingdom",
@@ -6952,7 +6952,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in animal kingdom."
+    "concept": "Key concept in animal kingdom."
   },
   {
     "id": "hx332",
@@ -6965,7 +6965,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Cnidoblasts/nematocysts in Cnidaria.",
-    "topicExplanation": "Cnidoblasts/nematocysts in Cnidaria. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Cnidoblasts/nematocysts in Cnidaria.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "animal-kingdom",
@@ -6973,7 +6973,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in animal kingdom."
+    "concept": "Key concept in animal kingdom."
   },
   {
     "id": "hx333",
@@ -6986,7 +6986,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Apple – thalamus contributes (false fruit).",
-    "topicExplanation": "Apple – thalamus contributes (false fruit). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Apple – thalamus contributes (false fruit).",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "morphology-plants",
@@ -6994,7 +6994,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in morphology plants."
+    "concept": "Key concept in morphology plants."
   },
   {
     "id": "hx334",
@@ -7007,7 +7007,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Bulliform cells in monocot leaves help rolling.",
-    "topicExplanation": "Bulliform cells in monocot leaves help rolling. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Bulliform cells in monocot leaves help rolling.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "anatomy-plants",
@@ -7015,7 +7015,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in anatomy plants."
+    "concept": "Key concept in anatomy plants."
   },
   {
     "id": "hx335",
@@ -7028,7 +7028,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 3,
     "explanation": "Ribosomes lack membrane.",
-    "topicExplanation": "Ribosomes lack membrane. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Ribosomes lack membrane.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "cell-unit",
@@ -7036,7 +7036,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in cell unit."
+    "concept": "Key concept in cell unit."
   },
   {
     "id": "hx336",
@@ -7049,7 +7049,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "A=T, G=C in dsDNA.",
-    "topicExplanation": "A=T, G=C in dsDNA. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "A=T, G=C in dsDNA.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "biomolecules",
@@ -7057,7 +7057,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in biomolecules."
+    "concept": "Key concept in biomolecules."
   },
   {
     "id": "hx337",
@@ -7070,7 +7070,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Glycogen – animal starch.",
-    "topicExplanation": "Glycogen – animal starch. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Glycogen – animal starch.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "biomolecules",
@@ -7078,7 +7078,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in biomolecules."
+    "concept": "Key concept in biomolecules."
   },
   {
     "id": "hx338",
@@ -7091,7 +7091,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "S phase = synthesis of DNA.",
-    "topicExplanation": "S phase = synthesis of DNA. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "S phase = synthesis of DNA.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "cell-cycle",
@@ -7099,7 +7099,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in cell cycle."
+    "concept": "Key concept in cell cycle."
   },
   {
     "id": "hx339",
@@ -7112,7 +7112,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Water splitting at PS II.",
-    "topicExplanation": "Water splitting at PS II. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Water splitting at PS II.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "photosynthesis",
@@ -7120,7 +7120,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in photosynthesis."
+    "concept": "Key concept in photosynthesis."
   },
   {
     "id": "hx340",
@@ -7133,7 +7133,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Carotenoids/xanthophylls transfer energy.",
-    "topicExplanation": "Carotenoids/xanthophylls transfer energy. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Carotenoids/xanthophylls transfer energy.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "photosynthesis",
@@ -7141,7 +7141,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in photosynthesis."
+    "concept": "Key concept in photosynthesis."
   },
   {
     "id": "hx341",
@@ -7154,7 +7154,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Yeast: pyruvate → ethanol + CO₂.",
-    "topicExplanation": "Yeast: pyruvate → ethanol + CO₂. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Yeast: pyruvate → ethanol + CO₂.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "respiration-plants",
@@ -7162,7 +7162,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in respiration plants."
+    "concept": "Key concept in respiration plants."
   },
   {
     "id": "hx342",
@@ -7175,7 +7175,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "LDP need day > critical length.",
-    "topicExplanation": "LDP need day > critical length. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "LDP need day > critical length.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "plant-growth",
@@ -7183,7 +7183,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in plant growth."
+    "concept": "Key concept in plant growth."
   },
   {
     "id": "hx343",
@@ -7196,7 +7196,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Jejunum-ileum major absorption.",
-    "topicExplanation": "Jejunum-ileum major absorption. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Jejunum-ileum major absorption.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "digestion-absorption",
@@ -7204,7 +7204,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in digestion absorption."
+    "concept": "Key concept in digestion absorption."
   },
   {
     "id": "hx344",
@@ -7217,7 +7217,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Medulla (and pons) regulate respiration.",
-    "topicExplanation": "Medulla (and pons) regulate respiration. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Medulla (and pons) regulate respiration.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "breathing",
@@ -7225,7 +7225,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in breathing."
+    "concept": "Key concept in breathing."
   },
   {
     "id": "hx345",
@@ -7238,7 +7238,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "O (esp. O−) universal donor RBC.",
-    "topicExplanation": "O (esp. O−) universal donor RBC. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "O (esp. O−) universal donor RBC.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "body-fluids",
@@ -7246,7 +7246,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in body fluids."
+    "concept": "Key concept in body fluids."
   },
   {
     "id": "hx346",
@@ -7259,7 +7259,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "P = atrial depolarisation.",
-    "topicExplanation": "P = atrial depolarisation. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "P = atrial depolarisation.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "body-fluids",
@@ -7267,7 +7267,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in body fluids."
+    "concept": "Key concept in body fluids."
   },
   {
     "id": "hx347",
@@ -7280,7 +7280,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "JG cells secrete renin.",
-    "topicExplanation": "JG cells secrete renin. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "JG cells secrete renin.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "excretory",
@@ -7288,7 +7288,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in excretory."
+    "concept": "Key concept in excretory."
   },
   {
     "id": "hx348",
@@ -7301,7 +7301,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "7 cervical vertebrae.",
-    "topicExplanation": "7 cervical vertebrae. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "7 cervical vertebrae.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "locomotion",
@@ -7309,7 +7309,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in locomotion."
+    "concept": "Key concept in locomotion."
   },
   {
     "id": "hx349",
@@ -7322,7 +7322,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Corpus callosum links hemispheres.",
-    "topicExplanation": "Corpus callosum links hemispheres. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Corpus callosum links hemispheres.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "neural",
@@ -7330,7 +7330,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in neural."
+    "concept": "Key concept in neural."
   },
   {
     "id": "hx350",
@@ -7343,7 +7343,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Stretch reflex – monosynaptic.",
-    "topicExplanation": "Stretch reflex – monosynaptic. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Stretch reflex – monosynaptic.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "neural",
@@ -7351,7 +7351,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in neural."
+    "concept": "Key concept in neural."
   },
   {
     "id": "hx351",
@@ -7364,7 +7364,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Pancreatic endocrine islets.",
-    "topicExplanation": "Pancreatic endocrine islets. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Pancreatic endocrine islets.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "chemical-coord",
@@ -7372,7 +7372,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in chemical coord."
+    "concept": "Key concept in chemical coord."
   },
   {
     "id": "hx352",
@@ -7385,7 +7385,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Blastocyst implants in endometrium.",
-    "topicExplanation": "Blastocyst implants in endometrium. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Blastocyst implants in endometrium.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "human-reproduction",
@@ -7393,7 +7393,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in human reproduction."
+    "concept": "Key concept in human reproduction."
   },
   {
     "id": "hx353",
@@ -7406,7 +7406,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Oxytocin: parturition + milk ejection.",
-    "topicExplanation": "Oxytocin: parturition + milk ejection. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Oxytocin: parturition + milk ejection.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "human-reproduction",
@@ -7414,7 +7414,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in human reproduction."
+    "concept": "Key concept in human reproduction."
   },
   {
     "id": "hx354",
@@ -7427,7 +7427,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Fertilisation outside body.",
-    "topicExplanation": "Fertilisation outside body. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Fertilisation outside body.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "reproductive-health",
@@ -7435,7 +7435,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in reproductive health."
+    "concept": "Key concept in reproductive health."
   },
   {
     "id": "hx355",
@@ -7448,7 +7448,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "IA and IB codominant.",
-    "topicExplanation": "IA and IB codominant. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "IA and IB codominant.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "genetics",
@@ -7456,7 +7456,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in genetics."
+    "concept": "Key concept in genetics."
   },
   {
     "id": "hx356",
@@ -7469,7 +7469,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Indels shift reading frame.",
-    "topicExplanation": "Indels shift reading frame. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Indels shift reading frame.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "genetics",
@@ -7477,7 +7477,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in genetics."
+    "concept": "Key concept in genetics."
   },
   {
     "id": "hx357",
@@ -7490,7 +7490,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "lac operon – inducible; CAP positive regulation.",
-    "topicExplanation": "lac operon – inducible; CAP positive regulation. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "lac operon – inducible; CAP positive regulation.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "molecular-basis",
@@ -7498,7 +7498,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in molecular basis."
+    "concept": "Key concept in molecular basis."
   },
   {
     "id": "hx358",
@@ -7511,7 +7511,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "~20–25k protein-coding genes.",
-    "topicExplanation": "~20–25k protein-coding genes. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "~20–25k protein-coding genes.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "molecular-basis",
@@ -7519,7 +7519,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in molecular basis."
+    "concept": "Key concept in molecular basis."
   },
   {
     "id": "hx359",
@@ -7532,7 +7532,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Classic adaptive radiation.",
-    "topicExplanation": "Classic adaptive radiation. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Classic adaptive radiation.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "evolution",
@@ -7540,7 +7540,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in evolution."
+    "concept": "Key concept in evolution."
   },
   {
     "id": "hx360",
@@ -7553,7 +7553,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "Homo sapiens ~1350–1450 cc.",
-    "topicExplanation": "Homo sapiens ~1350–1450 cc. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Homo sapiens ~1350–1450 cc.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "evolution",
@@ -7561,7 +7561,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in evolution."
+    "concept": "Key concept in evolution."
   },
   {
     "id": "hx361",
@@ -7574,7 +7574,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Widal – typhoid (Salmonella).",
-    "topicExplanation": "Widal – typhoid (Salmonella). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Widal – typhoid (Salmonella).",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "human-health",
@@ -7582,7 +7582,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in human health."
+    "concept": "Key concept in human health."
   },
   {
     "id": "hx362",
@@ -7595,7 +7595,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Opioid receptors in CNS/GI.",
-    "topicExplanation": "Opioid receptors in CNS/GI. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Opioid receptors in CNS/GI.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "human-health",
@@ -7603,7 +7603,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in human health."
+    "concept": "Key concept in human health."
   },
   {
     "id": "hx363",
@@ -7616,7 +7616,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Trichoderma – fungal biocontrol.",
-    "topicExplanation": "Trichoderma – fungal biocontrol. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Trichoderma – fungal biocontrol.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "microbes",
@@ -7624,7 +7624,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in microbes."
+    "concept": "Key concept in microbes."
   },
   {
     "id": "hx364",
@@ -7637,7 +7637,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Lactic acid bacteria.",
-    "topicExplanation": "Lactic acid bacteria. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Lactic acid bacteria.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "microbes",
@@ -7645,7 +7645,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in microbes."
+    "concept": "Key concept in microbes."
   },
   {
     "id": "hx365",
@@ -7658,7 +7658,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Detritus = dead particulate organic matter.",
-    "topicExplanation": "Detritus = dead particulate organic matter. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Detritus = dead particulate organic matter.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "ecosystem",
@@ -7666,7 +7666,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in ecosystem."
+    "concept": "Key concept in ecosystem."
   },
   {
     "id": "hx366",
@@ -7679,7 +7679,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "P cycle is sedimentary.",
-    "topicExplanation": "P cycle is sedimentary. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "P cycle is sedimentary.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "ecosystem",
@@ -7687,7 +7687,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in ecosystem."
+    "concept": "Key concept in ecosystem."
   },
   {
     "id": "hx367",
@@ -7700,7 +7700,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 3,
     "explanation": "Evil Quartet = habitat loss, overexploitation, invasion, co-extinction.",
-    "topicExplanation": "Evil Quartet = habitat loss, overexploitation, invasion, co-extinction. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Evil Quartet = habitat loss, overexploitation, invasion, co-extinction.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "biodiversity",
@@ -7708,7 +7708,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in biodiversity."
+    "concept": "Key concept in biodiversity."
   },
   {
     "id": "hx368",
@@ -7721,7 +7721,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "High BOD = more organic pollution.",
-    "topicExplanation": "High BOD = more organic pollution. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "High BOD = more organic pollution.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "environment-issues",
@@ -7729,7 +7729,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in environment issues."
+    "concept": "Key concept in environment issues."
   },
   {
     "id": "hx369",
@@ -7742,7 +7742,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Convert pollutants to less harmful gases.",
-    "topicExplanation": "Convert pollutants to less harmful gases. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Convert pollutants to less harmful gases.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "environment-issues",
@@ -7750,7 +7750,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in environment issues."
+    "concept": "Key concept in environment issues."
   },
   {
     "id": "hx370",
@@ -7763,7 +7763,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Limits extent of reaction.",
-    "topicExplanation": "Limits extent of reaction. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Limits extent of reaction.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "basic-concepts",
@@ -7771,7 +7771,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in basic concepts."
+    "concept": "Key concept in basic concepts."
   },
   {
     "id": "hx371",
@@ -7784,7 +7784,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Cr: 3d⁵ 4s¹ (half-filled stability).",
-    "topicExplanation": "Cr: 3d⁵ 4s¹ (half-filled stability). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Cr: 3d⁵ 4s¹ (half-filled stability).",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "structure-atom",
@@ -7792,7 +7792,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in structure atom."
+    "concept": "Key concept in structure atom."
   },
   {
     "id": "hx372",
@@ -7805,7 +7805,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "ΔSuniverse > 0 for irreversible spontaneous.",
-    "topicExplanation": "ΔSuniverse > 0 for irreversible spontaneous. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "ΔSuniverse > 0 for irreversible spontaneous.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "thermo",
@@ -7813,7 +7813,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in thermo."
+    "concept": "Key concept in thermo."
   },
   {
     "id": "hx373",
@@ -7826,7 +7826,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Ostwald: α=√(Ka/C) for weak electrolytes.",
-    "topicExplanation": "Ostwald: α=√(Ka/C) for weak electrolytes. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Ostwald: α=√(Ka/C) for weak electrolytes.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "equilibrium",
@@ -7834,7 +7834,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in equilibrium."
+    "concept": "Key concept in equilibrium."
   },
   {
     "id": "hx374",
@@ -7847,7 +7847,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Molality uses kg solvent – T independent.",
-    "topicExplanation": "Molality uses kg solvent – T independent. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Molality uses kg solvent – T independent.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "solutions",
@@ -7855,7 +7855,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in solutions."
+    "concept": "Key concept in solutions."
   },
   {
     "id": "hx375",
@@ -7868,7 +7868,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Oxidation at anode (negative in galvanic).",
-    "topicExplanation": "Oxidation at anode (negative in galvanic). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Oxidation at anode (negative in galvanic).",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "electrochemistry",
@@ -7876,7 +7876,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in electrochemistry."
+    "concept": "Key concept in electrochemistry."
   },
   {
     "id": "hx376",
@@ -7889,7 +7889,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "First order k has unit time⁻¹.",
-    "topicExplanation": "First order k has unit time⁻¹. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "First order k has unit time⁻¹.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "chemical-kinetics",
@@ -7897,7 +7897,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in chemical kinetics."
+    "concept": "Key concept in chemical kinetics."
   },
   {
     "id": "hx377",
@@ -7910,7 +7910,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Enzyme–substrate usually same phase (homo).",
-    "topicExplanation": "Enzyme–substrate usually same phase (homo). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Enzyme–substrate usually same phase (homo).",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "surface-chemistry",
@@ -7918,7 +7918,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in surface chemistry."
+    "concept": "Key concept in surface chemistry."
   },
   {
     "id": "hx378",
@@ -7931,7 +7931,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Moseley – atomic number.",
-    "topicExplanation": "Moseley – atomic number. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Moseley – atomic number.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "periodic",
@@ -7939,7 +7939,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in periodic."
+    "concept": "Key concept in periodic."
   },
   {
     "id": "hx379",
@@ -7952,7 +7952,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Polarisation → covalent character.",
-    "topicExplanation": "Polarisation → covalent character. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Polarisation → covalent character.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "chemical-bonding",
@@ -7960,7 +7960,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in chemical bonding."
+    "concept": "Key concept in chemical bonding."
   },
   {
     "id": "hx380",
@@ -7973,7 +7973,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Gypsum = CaSO₄·2H₂O.",
-    "topicExplanation": "Gypsum = CaSO₄·2H₂O. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Gypsum = CaSO₄·2H₂O.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "s-block",
@@ -7981,7 +7981,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in s block."
+    "concept": "Key concept in s block."
   },
   {
     "id": "hx381",
@@ -7994,7 +7994,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Pb²⁺ stabilised by inert pair.",
-    "topicExplanation": "Pb²⁺ stabilised by inert pair. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Pb²⁺ stabilised by inert pair.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "p-block",
@@ -8002,7 +8002,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in p block."
+    "concept": "Key concept in p block."
   },
   {
     "id": "hx382",
@@ -8015,7 +8015,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "O₃ allotrope of O.",
-    "topicExplanation": "O₃ allotrope of O. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "O₃ allotrope of O.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "p-block",
@@ -8023,7 +8023,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in p block."
+    "concept": "Key concept in p block."
   },
   {
     "id": "hx383",
@@ -8036,7 +8036,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "4f poor shielding → contraction.",
-    "topicExplanation": "4f poor shielding → contraction. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "4f poor shielding → contraction.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "d-f-block",
@@ -8044,7 +8044,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in d f block."
+    "concept": "Key concept in d f block."
   },
   {
     "id": "hx384",
@@ -8057,7 +8057,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "One d electron – d-d transition.",
-    "topicExplanation": "One d electron – d-d transition. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "One d electron – d-d transition.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "coordination",
@@ -8065,7 +8065,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in coordination."
+    "concept": "Key concept in coordination."
   },
   {
     "id": "hx385",
@@ -8078,7 +8078,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "C=C or cyclic restriction.",
-    "topicExplanation": "C=C or cyclic restriction. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "C=C or cyclic restriction.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "organic-basics",
@@ -8086,7 +8086,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in organic basics."
+    "concept": "Key concept in organic basics."
   },
   {
     "id": "hx386",
@@ -8099,7 +8099,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "UV halogenation – free radical.",
-    "topicExplanation": "UV halogenation – free radical. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "UV halogenation – free radical.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "hydrocarbons",
@@ -8107,7 +8107,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in hydrocarbons."
+    "concept": "Key concept in hydrocarbons."
   },
   {
     "id": "hx387",
@@ -8120,7 +8120,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Terminal alkyne H is acidic.",
-    "topicExplanation": "Terminal alkyne H is acidic. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Terminal alkyne H is acidic.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "hydrocarbons",
@@ -8128,7 +8128,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in hydrocarbons."
+    "concept": "Key concept in hydrocarbons."
   },
   {
     "id": "hx388",
@@ -8141,7 +8141,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Lucas: ZnCl₂/HCl – turbidity rates.",
-    "topicExplanation": "Lucas: ZnCl₂/HCl – turbidity rates. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Lucas: ZnCl₂/HCl – turbidity rates.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "alcohols-phenols",
@@ -8149,7 +8149,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in alcohols phenols."
+    "concept": "Key concept in alcohols phenols."
   },
   {
     "id": "hx389",
@@ -8162,7 +8162,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "HVZ – α-halo acids.",
-    "topicExplanation": "HVZ – α-halo acids. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "HVZ – α-halo acids.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "aldehydes-ketones",
@@ -8170,7 +8170,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in aldehydes ketones."
+    "concept": "Key concept in aldehydes ketones."
   },
   {
     "id": "hx390",
@@ -8183,7 +8183,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "3° amines: no carbylamine (no N–H).",
-    "topicExplanation": "3° amines: no carbylamine (no N–H). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "3° amines: no carbylamine (no N–H).",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "amines",
@@ -8191,7 +8191,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in amines."
+    "concept": "Key concept in amines."
   },
   {
     "id": "hx391",
@@ -8204,7 +8204,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Amino acids as zwitterions near pI.",
-    "topicExplanation": "Amino acids as zwitterions near pI. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Amino acids as zwitterions near pI.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "biomolecules-chem",
@@ -8212,7 +8212,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in biomolecules chem."
+    "concept": "Key concept in biomolecules chem."
   },
   {
     "id": "hx392",
@@ -8225,7 +8225,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "PTFE from tetrafluoroethene.",
-    "topicExplanation": "PTFE from tetrafluoroethene. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "PTFE from tetrafluoroethene.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "polymers",
@@ -8233,7 +8233,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in polymers."
+    "concept": "Key concept in polymers."
   },
   {
     "id": "hx393",
@@ -8246,7 +8246,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Antacids neutralise HCl.",
-    "topicExplanation": "Antacids neutralise HCl. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Antacids neutralise HCl.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "everyday-chemistry",
@@ -8254,7 +8254,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in everyday chemistry."
+    "concept": "Key concept in everyday chemistry."
   },
   {
     "id": "hx394",
@@ -8267,7 +8267,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Systematic – instrument/method correction.",
-    "topicExplanation": "Systematic – instrument/method correction. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Systematic – instrument/method correction.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "units-measurements",
@@ -8275,7 +8275,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in units measurements."
+    "concept": "Key concept in units measurements."
   },
   {
     "id": "hx395",
@@ -8288,7 +8288,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "vAB = vA − vB.",
-    "topicExplanation": "vAB = vA − vB. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "vAB = vA − vB.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "motion-straight",
@@ -8296,7 +8296,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in motion straight."
+    "concept": "Key concept in motion straight."
   },
   {
     "id": "hx396",
@@ -8309,7 +8309,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "a·b = ab cos90° = 0.",
-    "topicExplanation": "a·b = ab cos90° = 0. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "a·b = ab cos90° = 0.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "motion-plane",
@@ -8317,7 +8317,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in motion plane."
+    "concept": "Key concept in motion plane."
   },
   {
     "id": "hx397",
@@ -8330,7 +8330,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Pseudo/fictitious forces in non-inertial frames.",
-    "topicExplanation": "Pseudo/fictitious forces in non-inertial frames. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Pseudo/fictitious forces in non-inertial frames.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "laws-motion",
@@ -8338,7 +8338,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in laws motion."
+    "concept": "Key concept in laws motion."
   },
   {
     "id": "hx398",
@@ -8351,7 +8351,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Centripetal is toward centre; centrifugal is pseudo in rotating frame.",
-    "topicExplanation": "Centripetal is toward centre; centrifugal is pseudo in rotating frame. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Centripetal is toward centre; centrifugal is pseudo in rotating frame.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "laws-motion",
@@ -8359,7 +8359,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in laws motion."
+    "concept": "Key concept in laws motion."
   },
   {
     "id": "hx399",
@@ -8372,7 +8372,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "P=F·v → [MLT⁻²][LT⁻¹]=[ML²T⁻³].",
-    "topicExplanation": "P=F·v → [MLT⁻²][LT⁻¹]=[ML²T⁻³]. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "P=F·v → [MLT⁻²][LT⁻¹]=[ML²T⁻³].",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "work-energy",
@@ -8380,7 +8380,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in work energy."
+    "concept": "Key concept in work energy."
   },
   {
     "id": "hx400",
@@ -8393,7 +8393,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "τ = Iα.",
-    "topicExplanation": "τ = Iα. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "τ = Iα.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "rotational",
@@ -8401,7 +8401,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in rotational."
+    "concept": "Key concept in rotational."
   },
   {
     "id": "hx401",
@@ -8414,7 +8414,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Pure rolling may need static friction for acceleration.",
-    "topicExplanation": "Pure rolling may need static friction for acceleration. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Pure rolling may need static friction for acceleration.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "rotational",
@@ -8422,7 +8422,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in rotational."
+    "concept": "Key concept in rotational."
   },
   {
     "id": "hx402",
@@ -8435,7 +8435,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "g varies with height, depth, latitude.",
-    "topicExplanation": "g varies with height, depth, latitude. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "g varies with height, depth, latitude.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "gravitation",
@@ -8443,7 +8443,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in gravitation."
+    "concept": "Key concept in gravitation."
   },
   {
     "id": "hx403",
@@ -8456,7 +8456,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Y = longitudinal stress/strain.",
-    "topicExplanation": "Y = longitudinal stress/strain. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Y = longitudinal stress/strain.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "mechanical-solids",
@@ -8464,7 +8464,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in mechanical solids."
+    "concept": "Key concept in mechanical solids."
   },
   {
     "id": "hx404",
@@ -8477,7 +8477,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "η in Pa·s.",
-    "topicExplanation": "η in Pa·s. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "η in Pa·s.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "mechanical-fluids",
@@ -8485,7 +8485,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in mechanical fluids."
+    "concept": "Key concept in mechanical fluids."
   },
   {
     "id": "hx405",
@@ -8498,7 +8498,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "γapp = γreal − γvessel.",
-    "topicExplanation": "γapp = γreal − γvessel. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "γapp = γreal − γvessel.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "thermal-properties",
@@ -8506,7 +8506,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in thermal properties."
+    "concept": "Key concept in thermal properties."
   },
   {
     "id": "hx406",
@@ -8519,7 +8519,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "ΔQ = ΔU + W.",
-    "topicExplanation": "ΔQ = ΔU + W. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "ΔQ = ΔU + W.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "thermodynamics-phy",
@@ -8527,7 +8527,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in thermodynamics phy."
+    "concept": "Key concept in thermodynamics phy."
   },
   {
     "id": "hx407",
@@ -8540,7 +8540,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "0 K = −273.15°C.",
-    "topicExplanation": "0 K = −273.15°C. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "0 K = −273.15°C.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "kinetic-theory",
@@ -8548,7 +8548,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in kinetic theory."
+    "concept": "Key concept in kinetic theory."
   },
   {
     "id": "hx408",
@@ -8561,7 +8561,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "E = ½ k A² ∝ A².",
-    "topicExplanation": "E = ½ k A² ∝ A². Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "E = ½ k A² ∝ A².",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "oscillations",
@@ -8569,7 +8569,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in oscillations."
+    "concept": "Key concept in oscillations."
   },
   {
     "id": "hx409",
@@ -8582,7 +8582,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Beat freq = difference of frequencies.",
-    "topicExplanation": "Beat freq = difference of frequencies. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Beat freq = difference of frequencies.",
     "subjectId": "physics",
     "classId": "phy-11",
     "chapterId": "waves",
@@ -8590,7 +8590,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in waves."
+    "concept": "Key concept in waves."
   },
   {
     "id": "hx410",
@@ -8603,7 +8603,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "E=σ/(2ε₀) independent of r.",
-    "topicExplanation": "E=σ/(2ε₀) independent of r. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "E=σ/(2ε₀) independent of r.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "electric-charges",
@@ -8611,7 +8611,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in electric charges."
+    "concept": "Key concept in electric charges."
   },
   {
     "id": "hx411",
@@ -8624,7 +8624,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "τ = p × E.",
-    "topicExplanation": "τ = p × E. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "τ = p × E.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "electric-charges",
@@ -8632,7 +8632,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in electric charges."
+    "concept": "Key concept in electric charges."
   },
   {
     "id": "hx412",
@@ -8645,7 +8645,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "ΔV=0 ⇒ W=qΔV=0.",
-    "topicExplanation": "ΔV=0 ⇒ W=qΔV=0. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "ΔV=0 ⇒ W=qΔV=0.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "electrostatics",
@@ -8653,7 +8653,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in electrostatics."
+    "concept": "Key concept in electrostatics."
   },
   {
     "id": "hx413",
@@ -8666,7 +8666,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "K = E₀/E in dielectric.",
-    "topicExplanation": "K = E₀/E in dielectric. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "K = E₀/E in dielectric.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "electrostatics",
@@ -8674,7 +8674,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in electrostatics."
+    "concept": "Key concept in electrostatics."
   },
   {
     "id": "hx414",
@@ -8687,7 +8687,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Ohmic conductors: V=IR.",
-    "topicExplanation": "Ohmic conductors: V=IR. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Ohmic conductors: V=IR.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "current-electricity",
@@ -8695,7 +8695,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in current electricity."
+    "concept": "Key concept in current electricity."
   },
   {
     "id": "hx415",
@@ -8708,7 +8708,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Metal resistivity rises with T.",
-    "topicExplanation": "Metal resistivity rises with T. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Metal resistivity rises with T.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "current-electricity",
@@ -8716,7 +8716,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in current electricity."
+    "concept": "Key concept in current electricity."
   },
   {
     "id": "hx416",
@@ -8729,7 +8729,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "dB from Idl.",
-    "topicExplanation": "dB from Idl. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "dB from Idl.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "moving-charges",
@@ -8737,7 +8737,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in moving charges."
+    "concept": "Key concept in moving charges."
   },
   {
     "id": "hx417",
@@ -8750,7 +8750,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "∮B·dl = μ₀ I_enc.",
-    "topicExplanation": "∮B·dl = μ₀ I_enc. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "∮B·dl = μ₀ I_enc.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "moving-charges",
@@ -8758,7 +8758,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in moving charges."
+    "concept": "Key concept in moving charges."
   },
   {
     "id": "hx418",
@@ -8771,7 +8771,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "M = m × 2l.",
-    "topicExplanation": "M = m × 2l. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "M = m × 2l.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "magnetism-matter",
@@ -8779,7 +8779,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in magnetism matter."
+    "concept": "Key concept in magnetism matter."
   },
   {
     "id": "hx419",
@@ -8792,7 +8792,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Direction opposing cause.",
-    "topicExplanation": "Direction opposing cause. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Direction opposing cause.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "emi",
@@ -8800,7 +8800,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in emi."
+    "concept": "Key concept in emi."
   },
   {
     "id": "hx420",
@@ -8813,7 +8813,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "L in henry.",
-    "topicExplanation": "L in henry. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "L in henry.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "emi",
@@ -8821,7 +8821,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in emi."
+    "concept": "Key concept in emi."
   },
   {
     "id": "hx421",
@@ -8834,7 +8834,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "VsIs = VpIp (ideal).",
-    "topicExplanation": "VsIs = VpIp (ideal). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "VsIs = VpIp (ideal).",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "ac",
@@ -8842,7 +8842,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in ac."
+    "concept": "Key concept in ac."
   },
   {
     "id": "hx422",
@@ -8855,7 +8855,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Vrms = V0/√2.",
-    "topicExplanation": "Vrms = V0/√2. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Vrms = V0/√2.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "ac",
@@ -8863,7 +8863,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in ac."
+    "concept": "Key concept in ac."
   },
   {
     "id": "hx423",
@@ -8876,7 +8876,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Id = ε₀ dΦE/dt.",
-    "topicExplanation": "Id = ε₀ dΦE/dt. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Id = ε₀ dΦE/dt.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "em-waves",
@@ -8884,7 +8884,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in em waves."
+    "concept": "Key concept in em waves."
   },
   {
     "id": "hx424",
@@ -8897,7 +8897,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "1/v+1/u=1/f (sign convention).",
-    "topicExplanation": "1/v+1/u=1/f (sign convention). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "1/v+1/u=1/f (sign convention).",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "optics",
@@ -8905,7 +8905,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in optics."
+    "concept": "Key concept in optics."
   },
   {
     "id": "hx425",
@@ -8918,7 +8918,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "n1 sini = n2 sinr.",
-    "topicExplanation": "n1 sini = n2 sinr. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "n1 sini = n2 sinr.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "optics",
@@ -8926,7 +8926,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in optics."
+    "concept": "Key concept in optics."
   },
   {
     "id": "hx426",
@@ -8939,7 +8939,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "m = 1 + D/f for image at D.",
-    "topicExplanation": "m = 1 + D/f for image at D. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "m = 1 + D/f for image at D.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "optics",
@@ -8947,7 +8947,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in optics."
+    "concept": "Key concept in optics."
   },
   {
     "id": "hx427",
@@ -8960,7 +8960,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Secondary wavelets construct new wavefront.",
-    "topicExplanation": "Secondary wavelets construct new wavefront. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Secondary wavelets construct new wavefront.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "wave-optics",
@@ -8968,7 +8968,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in wave optics."
+    "concept": "Key concept in wave optics."
   },
   {
     "id": "hx428",
@@ -8981,7 +8981,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Only transverse waves polarise.",
-    "topicExplanation": "Only transverse waves polarise. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Only transverse waves polarise.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "wave-optics",
@@ -8989,7 +8989,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in wave optics."
+    "concept": "Key concept in wave optics."
   },
   {
     "id": "hx429",
@@ -9002,7 +9002,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "λ=h/p.",
-    "topicExplanation": "λ=h/p. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "λ=h/p.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "dual-nature",
@@ -9010,7 +9010,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in dual nature."
+    "concept": "Key concept in dual nature."
   },
   {
     "id": "hx430",
@@ -9023,7 +9023,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Classical radiation → unstable atom.",
-    "topicExplanation": "Classical radiation → unstable atom. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Classical radiation → unstable atom.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "atoms",
@@ -9031,7 +9031,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in atoms."
+    "concept": "Key concept in atoms."
   },
   {
     "id": "hx431",
@@ -9044,7 +9044,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Balmer – visible region.",
-    "topicExplanation": "Balmer – visible region. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Balmer – visible region.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "atoms",
@@ -9052,7 +9052,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in atoms."
+    "concept": "Key concept in atoms."
   },
   {
     "id": "hx432",
@@ -9065,7 +9065,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Most stable around Fe-56.",
-    "topicExplanation": "Most stable around Fe-56. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Most stable around Fe-56.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "nuclei",
@@ -9073,7 +9073,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in nuclei."
+    "concept": "Key concept in nuclei."
   },
   {
     "id": "hx433",
@@ -9086,7 +9086,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Isotopes: same atomic number.",
-    "topicExplanation": "Isotopes: same atomic number. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Isotopes: same atomic number.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "nuclei",
@@ -9094,7 +9094,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in nuclei."
+    "concept": "Key concept in nuclei."
   },
   {
     "id": "hx434",
@@ -9107,7 +9107,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Donor doped → electrons majority.",
-    "topicExplanation": "Donor doped → electrons majority. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Donor doped → electrons majority.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "semiconductors",
@@ -9115,7 +9115,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in semiconductors."
+    "concept": "Key concept in semiconductors."
   },
   {
     "id": "hx435",
@@ -9128,7 +9128,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Zener – voltage regulator.",
-    "topicExplanation": "Zener – voltage regulator. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Zener – voltage regulator.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "semiconductors",
@@ -9136,7 +9136,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in semiconductors."
+    "concept": "Key concept in semiconductors."
   },
   {
     "id": "hx436",
@@ -9149,7 +9149,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "NAND (and NOR) are universal.",
-    "topicExplanation": "NAND (and NOR) are universal. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "NAND (and NOR) are universal.",
     "subjectId": "physics",
     "classId": "phy-12",
     "chapterId": "semiconductors",
@@ -9157,7 +9157,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in semiconductors."
+    "concept": "Key concept in semiconductors."
   },
   {
     "id": "hx437",
@@ -9170,7 +9170,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Mosses have protonema stage.",
-    "topicExplanation": "Mosses have protonema stage. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Mosses have protonema stage.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "plant-kingdom",
@@ -9178,7 +9178,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in plant kingdom."
+    "concept": "Key concept in plant kingdom."
   },
   {
     "id": "hx438",
@@ -9191,7 +9191,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "Many ferns are homosporous; Selaginella is hetero.",
-    "topicExplanation": "Many ferns are homosporous; Selaginella is hetero. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Many ferns are homosporous; Selaginella is hetero.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "plant-kingdom",
@@ -9199,7 +9199,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in plant kingdom."
+    "concept": "Key concept in plant kingdom."
   },
   {
     "id": "hx439",
@@ -9212,7 +9212,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Gymnosperm = naked seeds/ovules.",
-    "topicExplanation": "Gymnosperm = naked seeds/ovules. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Gymnosperm = naked seeds/ovules.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "plant-kingdom",
@@ -9220,7 +9220,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in plant kingdom."
+    "concept": "Key concept in plant kingdom."
   },
   {
     "id": "hx440",
@@ -9233,7 +9233,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Annelids show metamerism.",
-    "topicExplanation": "Annelids show metamerism. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Annelids show metamerism.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "animal-kingdom",
@@ -9241,7 +9241,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in animal kingdom."
+    "concept": "Key concept in animal kingdom."
   },
   {
     "id": "hx441",
@@ -9254,7 +9254,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Cnidoblasts/nematocysts in Cnidaria.",
-    "topicExplanation": "Cnidoblasts/nematocysts in Cnidaria. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Cnidoblasts/nematocysts in Cnidaria.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "animal-kingdom",
@@ -9262,7 +9262,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in animal kingdom."
+    "concept": "Key concept in animal kingdom."
   },
   {
     "id": "hx442",
@@ -9275,7 +9275,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Apple – thalamus contributes (false fruit).",
-    "topicExplanation": "Apple – thalamus contributes (false fruit). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Apple – thalamus contributes (false fruit).",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "morphology-plants",
@@ -9283,7 +9283,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in morphology plants."
+    "concept": "Key concept in morphology plants."
   },
   {
     "id": "hx443",
@@ -9296,7 +9296,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Bulliform cells in monocot leaves help rolling.",
-    "topicExplanation": "Bulliform cells in monocot leaves help rolling. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Bulliform cells in monocot leaves help rolling.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "anatomy-plants",
@@ -9304,7 +9304,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in anatomy plants."
+    "concept": "Key concept in anatomy plants."
   },
   {
     "id": "hx444",
@@ -9317,7 +9317,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 3,
     "explanation": "Ribosomes lack membrane.",
-    "topicExplanation": "Ribosomes lack membrane. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Ribosomes lack membrane.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "cell-unit",
@@ -9325,7 +9325,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in cell unit."
+    "concept": "Key concept in cell unit."
   },
   {
     "id": "hx445",
@@ -9338,7 +9338,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "A=T, G=C in dsDNA.",
-    "topicExplanation": "A=T, G=C in dsDNA. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "A=T, G=C in dsDNA.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "biomolecules",
@@ -9346,7 +9346,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in biomolecules."
+    "concept": "Key concept in biomolecules."
   },
   {
     "id": "hx446",
@@ -9359,7 +9359,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Glycogen – animal starch.",
-    "topicExplanation": "Glycogen – animal starch. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Glycogen – animal starch.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "biomolecules",
@@ -9367,7 +9367,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in biomolecules."
+    "concept": "Key concept in biomolecules."
   },
   {
     "id": "hx447",
@@ -9380,7 +9380,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "S phase = synthesis of DNA.",
-    "topicExplanation": "S phase = synthesis of DNA. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "S phase = synthesis of DNA.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "cell-cycle",
@@ -9388,7 +9388,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in cell cycle."
+    "concept": "Key concept in cell cycle."
   },
   {
     "id": "hx448",
@@ -9401,7 +9401,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Water splitting at PS II.",
-    "topicExplanation": "Water splitting at PS II. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Water splitting at PS II.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "photosynthesis",
@@ -9409,7 +9409,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in photosynthesis."
+    "concept": "Key concept in photosynthesis."
   },
   {
     "id": "hx449",
@@ -9422,7 +9422,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Carotenoids/xanthophylls transfer energy.",
-    "topicExplanation": "Carotenoids/xanthophylls transfer energy. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Carotenoids/xanthophylls transfer energy.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "photosynthesis",
@@ -9430,7 +9430,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in photosynthesis."
+    "concept": "Key concept in photosynthesis."
   },
   {
     "id": "hx450",
@@ -9443,7 +9443,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Yeast: pyruvate → ethanol + CO₂.",
-    "topicExplanation": "Yeast: pyruvate → ethanol + CO₂. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Yeast: pyruvate → ethanol + CO₂.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "respiration-plants",
@@ -9451,7 +9451,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in respiration plants."
+    "concept": "Key concept in respiration plants."
   },
   {
     "id": "hx451",
@@ -9464,7 +9464,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "LDP need day > critical length.",
-    "topicExplanation": "LDP need day > critical length. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "LDP need day > critical length.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "plant-growth",
@@ -9472,7 +9472,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in plant growth."
+    "concept": "Key concept in plant growth."
   },
   {
     "id": "hx452",
@@ -9485,7 +9485,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Jejunum-ileum major absorption.",
-    "topicExplanation": "Jejunum-ileum major absorption. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Jejunum-ileum major absorption.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "digestion-absorption",
@@ -9493,7 +9493,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in digestion absorption."
+    "concept": "Key concept in digestion absorption."
   },
   {
     "id": "hx453",
@@ -9506,7 +9506,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Medulla (and pons) regulate respiration.",
-    "topicExplanation": "Medulla (and pons) regulate respiration. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Medulla (and pons) regulate respiration.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "breathing",
@@ -9514,7 +9514,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in breathing."
+    "concept": "Key concept in breathing."
   },
   {
     "id": "hx454",
@@ -9527,7 +9527,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "O (esp. O−) universal donor RBC.",
-    "topicExplanation": "O (esp. O−) universal donor RBC. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "O (esp. O−) universal donor RBC.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "body-fluids",
@@ -9535,7 +9535,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in body fluids."
+    "concept": "Key concept in body fluids."
   },
   {
     "id": "hx455",
@@ -9548,7 +9548,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "P = atrial depolarisation.",
-    "topicExplanation": "P = atrial depolarisation. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "P = atrial depolarisation.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "body-fluids",
@@ -9556,7 +9556,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in body fluids."
+    "concept": "Key concept in body fluids."
   },
   {
     "id": "hx456",
@@ -9569,7 +9569,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "JG cells secrete renin.",
-    "topicExplanation": "JG cells secrete renin. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "JG cells secrete renin.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "excretory",
@@ -9577,7 +9577,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in excretory."
+    "concept": "Key concept in excretory."
   },
   {
     "id": "hx457",
@@ -9590,7 +9590,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "7 cervical vertebrae.",
-    "topicExplanation": "7 cervical vertebrae. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "7 cervical vertebrae.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "locomotion",
@@ -9598,7 +9598,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in locomotion."
+    "concept": "Key concept in locomotion."
   },
   {
     "id": "hx458",
@@ -9611,7 +9611,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Corpus callosum links hemispheres.",
-    "topicExplanation": "Corpus callosum links hemispheres. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Corpus callosum links hemispheres.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "neural",
@@ -9619,7 +9619,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in neural."
+    "concept": "Key concept in neural."
   },
   {
     "id": "hx459",
@@ -9632,7 +9632,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Stretch reflex – monosynaptic.",
-    "topicExplanation": "Stretch reflex – monosynaptic. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Stretch reflex – monosynaptic.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "neural",
@@ -9640,7 +9640,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in neural."
+    "concept": "Key concept in neural."
   },
   {
     "id": "hx460",
@@ -9653,7 +9653,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Pancreatic endocrine islets.",
-    "topicExplanation": "Pancreatic endocrine islets. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Pancreatic endocrine islets.",
     "subjectId": "biology",
     "classId": "bio-11",
     "chapterId": "chemical-coord",
@@ -9661,7 +9661,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in chemical coord."
+    "concept": "Key concept in chemical coord."
   },
   {
     "id": "hx461",
@@ -9674,7 +9674,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Blastocyst implants in endometrium.",
-    "topicExplanation": "Blastocyst implants in endometrium. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Blastocyst implants in endometrium.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "human-reproduction",
@@ -9682,7 +9682,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in human reproduction."
+    "concept": "Key concept in human reproduction."
   },
   {
     "id": "hx462",
@@ -9695,7 +9695,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Oxytocin: parturition + milk ejection.",
-    "topicExplanation": "Oxytocin: parturition + milk ejection. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Oxytocin: parturition + milk ejection.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "human-reproduction",
@@ -9703,7 +9703,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in human reproduction."
+    "concept": "Key concept in human reproduction."
   },
   {
     "id": "hx463",
@@ -9716,7 +9716,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Fertilisation outside body.",
-    "topicExplanation": "Fertilisation outside body. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Fertilisation outside body.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "reproductive-health",
@@ -9724,7 +9724,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in reproductive health."
+    "concept": "Key concept in reproductive health."
   },
   {
     "id": "hx464",
@@ -9737,7 +9737,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "IA and IB codominant.",
-    "topicExplanation": "IA and IB codominant. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "IA and IB codominant.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "genetics",
@@ -9745,7 +9745,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in genetics."
+    "concept": "Key concept in genetics."
   },
   {
     "id": "hx465",
@@ -9758,7 +9758,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Indels shift reading frame.",
-    "topicExplanation": "Indels shift reading frame. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Indels shift reading frame.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "genetics",
@@ -9766,7 +9766,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in genetics."
+    "concept": "Key concept in genetics."
   },
   {
     "id": "hx466",
@@ -9779,7 +9779,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "lac operon – inducible; CAP positive regulation.",
-    "topicExplanation": "lac operon – inducible; CAP positive regulation. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "lac operon – inducible; CAP positive regulation.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "molecular-basis",
@@ -9787,7 +9787,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in molecular basis."
+    "concept": "Key concept in molecular basis."
   },
   {
     "id": "hx467",
@@ -9800,7 +9800,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "~20–25k protein-coding genes.",
-    "topicExplanation": "~20–25k protein-coding genes. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "~20–25k protein-coding genes.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "molecular-basis",
@@ -9808,7 +9808,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in molecular basis."
+    "concept": "Key concept in molecular basis."
   },
   {
     "id": "hx468",
@@ -9821,7 +9821,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Classic adaptive radiation.",
-    "topicExplanation": "Classic adaptive radiation. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Classic adaptive radiation.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "evolution",
@@ -9829,7 +9829,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in evolution."
+    "concept": "Key concept in evolution."
   },
   {
     "id": "hx469",
@@ -9842,7 +9842,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "Homo sapiens ~1350–1450 cc.",
-    "topicExplanation": "Homo sapiens ~1350–1450 cc. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Homo sapiens ~1350–1450 cc.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "evolution",
@@ -9850,7 +9850,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in evolution."
+    "concept": "Key concept in evolution."
   },
   {
     "id": "hx470",
@@ -9863,7 +9863,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Widal – typhoid (Salmonella).",
-    "topicExplanation": "Widal – typhoid (Salmonella). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Widal – typhoid (Salmonella).",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "human-health",
@@ -9871,7 +9871,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in human health."
+    "concept": "Key concept in human health."
   },
   {
     "id": "hx471",
@@ -9884,7 +9884,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Opioid receptors in CNS/GI.",
-    "topicExplanation": "Opioid receptors in CNS/GI. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Opioid receptors in CNS/GI.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "human-health",
@@ -9892,7 +9892,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in human health."
+    "concept": "Key concept in human health."
   },
   {
     "id": "hx472",
@@ -9905,7 +9905,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Trichoderma – fungal biocontrol.",
-    "topicExplanation": "Trichoderma – fungal biocontrol. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Trichoderma – fungal biocontrol.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "microbes",
@@ -9913,7 +9913,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in microbes."
+    "concept": "Key concept in microbes."
   },
   {
     "id": "hx473",
@@ -9926,7 +9926,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Lactic acid bacteria.",
-    "topicExplanation": "Lactic acid bacteria. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Lactic acid bacteria.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "microbes",
@@ -9934,7 +9934,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in microbes."
+    "concept": "Key concept in microbes."
   },
   {
     "id": "hx474",
@@ -9947,7 +9947,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Detritus = dead particulate organic matter.",
-    "topicExplanation": "Detritus = dead particulate organic matter. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Detritus = dead particulate organic matter.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "ecosystem",
@@ -9955,7 +9955,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in ecosystem."
+    "concept": "Key concept in ecosystem."
   },
   {
     "id": "hx475",
@@ -9968,7 +9968,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "P cycle is sedimentary.",
-    "topicExplanation": "P cycle is sedimentary. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "P cycle is sedimentary.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "ecosystem",
@@ -9976,7 +9976,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in ecosystem."
+    "concept": "Key concept in ecosystem."
   },
   {
     "id": "hx476",
@@ -9989,7 +9989,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 3,
     "explanation": "Evil Quartet = habitat loss, overexploitation, invasion, co-extinction.",
-    "topicExplanation": "Evil Quartet = habitat loss, overexploitation, invasion, co-extinction. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Evil Quartet = habitat loss, overexploitation, invasion, co-extinction.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "biodiversity",
@@ -9997,7 +9997,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in biodiversity."
+    "concept": "Key concept in biodiversity."
   },
   {
     "id": "hx477",
@@ -10010,7 +10010,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "High BOD = more organic pollution.",
-    "topicExplanation": "High BOD = more organic pollution. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "High BOD = more organic pollution.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "environment-issues",
@@ -10018,7 +10018,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in environment issues."
+    "concept": "Key concept in environment issues."
   },
   {
     "id": "hx478",
@@ -10031,7 +10031,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Convert pollutants to less harmful gases.",
-    "topicExplanation": "Convert pollutants to less harmful gases. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Convert pollutants to less harmful gases.",
     "subjectId": "biology",
     "classId": "bio-12",
     "chapterId": "environment-issues",
@@ -10039,7 +10039,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in environment issues."
+    "concept": "Key concept in environment issues."
   },
   {
     "id": "hx479",
@@ -10052,7 +10052,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Limits extent of reaction.",
-    "topicExplanation": "Limits extent of reaction. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Limits extent of reaction.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "basic-concepts",
@@ -10060,7 +10060,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in basic concepts."
+    "concept": "Key concept in basic concepts."
   },
   {
     "id": "hx480",
@@ -10073,7 +10073,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Cr: 3d⁵ 4s¹ (half-filled stability).",
-    "topicExplanation": "Cr: 3d⁵ 4s¹ (half-filled stability). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Cr: 3d⁵ 4s¹ (half-filled stability).",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "structure-atom",
@@ -10081,7 +10081,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in structure atom."
+    "concept": "Key concept in structure atom."
   },
   {
     "id": "hx481",
@@ -10094,7 +10094,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "ΔSuniverse > 0 for irreversible spontaneous.",
-    "topicExplanation": "ΔSuniverse > 0 for irreversible spontaneous. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "ΔSuniverse > 0 for irreversible spontaneous.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "thermo",
@@ -10102,7 +10102,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in thermo."
+    "concept": "Key concept in thermo."
   },
   {
     "id": "hx482",
@@ -10115,7 +10115,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Ostwald: α=√(Ka/C) for weak electrolytes.",
-    "topicExplanation": "Ostwald: α=√(Ka/C) for weak electrolytes. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Ostwald: α=√(Ka/C) for weak electrolytes.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "equilibrium",
@@ -10123,7 +10123,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in equilibrium."
+    "concept": "Key concept in equilibrium."
   },
   {
     "id": "hx483",
@@ -10136,7 +10136,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Molality uses kg solvent – T independent.",
-    "topicExplanation": "Molality uses kg solvent – T independent. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Molality uses kg solvent – T independent.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "solutions",
@@ -10144,7 +10144,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in solutions."
+    "concept": "Key concept in solutions."
   },
   {
     "id": "hx484",
@@ -10157,7 +10157,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Oxidation at anode (negative in galvanic).",
-    "topicExplanation": "Oxidation at anode (negative in galvanic). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Oxidation at anode (negative in galvanic).",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "electrochemistry",
@@ -10165,7 +10165,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in electrochemistry."
+    "concept": "Key concept in electrochemistry."
   },
   {
     "id": "hx485",
@@ -10178,7 +10178,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "First order k has unit time⁻¹.",
-    "topicExplanation": "First order k has unit time⁻¹. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "First order k has unit time⁻¹.",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "chemical-kinetics",
@@ -10186,7 +10186,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in chemical kinetics."
+    "concept": "Key concept in chemical kinetics."
   },
   {
     "id": "hx486",
@@ -10199,7 +10199,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Enzyme–substrate usually same phase (homo).",
-    "topicExplanation": "Enzyme–substrate usually same phase (homo). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Enzyme–substrate usually same phase (homo).",
     "subjectId": "chemistry",
     "classId": "chem-physical",
     "chapterId": "surface-chemistry",
@@ -10207,7 +10207,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in surface chemistry."
+    "concept": "Key concept in surface chemistry."
   },
   {
     "id": "hx487",
@@ -10220,7 +10220,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Moseley – atomic number.",
-    "topicExplanation": "Moseley – atomic number. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Moseley – atomic number.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "periodic",
@@ -10228,7 +10228,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in periodic."
+    "concept": "Key concept in periodic."
   },
   {
     "id": "hx488",
@@ -10241,7 +10241,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Polarisation → covalent character.",
-    "topicExplanation": "Polarisation → covalent character. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Polarisation → covalent character.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "chemical-bonding",
@@ -10249,7 +10249,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in chemical bonding."
+    "concept": "Key concept in chemical bonding."
   },
   {
     "id": "hx489",
@@ -10262,7 +10262,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Gypsum = CaSO₄·2H₂O.",
-    "topicExplanation": "Gypsum = CaSO₄·2H₂O. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Gypsum = CaSO₄·2H₂O.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "s-block",
@@ -10270,7 +10270,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in s block."
+    "concept": "Key concept in s block."
   },
   {
     "id": "hx490",
@@ -10283,7 +10283,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Pb²⁺ stabilised by inert pair.",
-    "topicExplanation": "Pb²⁺ stabilised by inert pair. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Pb²⁺ stabilised by inert pair.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "p-block",
@@ -10291,7 +10291,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in p block."
+    "concept": "Key concept in p block."
   },
   {
     "id": "hx491",
@@ -10304,7 +10304,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "O₃ allotrope of O.",
-    "topicExplanation": "O₃ allotrope of O. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "O₃ allotrope of O.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "p-block",
@@ -10312,7 +10312,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in p block."
+    "concept": "Key concept in p block."
   },
   {
     "id": "hx492",
@@ -10325,7 +10325,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "4f poor shielding → contraction.",
-    "topicExplanation": "4f poor shielding → contraction. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "4f poor shielding → contraction.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "d-f-block",
@@ -10333,7 +10333,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in d f block."
+    "concept": "Key concept in d f block."
   },
   {
     "id": "hx493",
@@ -10346,7 +10346,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "One d electron – d-d transition.",
-    "topicExplanation": "One d electron – d-d transition. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "One d electron – d-d transition.",
     "subjectId": "chemistry",
     "classId": "chem-inorganic",
     "chapterId": "coordination",
@@ -10354,7 +10354,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in coordination."
+    "concept": "Key concept in coordination."
   },
   {
     "id": "hx494",
@@ -10367,7 +10367,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "C=C or cyclic restriction.",
-    "topicExplanation": "C=C or cyclic restriction. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "C=C or cyclic restriction.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "organic-basics",
@@ -10375,7 +10375,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in organic basics."
+    "concept": "Key concept in organic basics."
   },
   {
     "id": "hx495",
@@ -10388,7 +10388,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "UV halogenation – free radical.",
-    "topicExplanation": "UV halogenation – free radical. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "UV halogenation – free radical.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "hydrocarbons",
@@ -10396,7 +10396,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2019,
-    "concept": "High-yield NEET concept in hydrocarbons."
+    "concept": "Key concept in hydrocarbons."
   },
   {
     "id": "hx496",
@@ -10409,7 +10409,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 1,
     "explanation": "Terminal alkyne H is acidic.",
-    "topicExplanation": "Terminal alkyne H is acidic. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Terminal alkyne H is acidic.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "hydrocarbons",
@@ -10417,7 +10417,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Medium",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in hydrocarbons."
+    "concept": "Key concept in hydrocarbons."
   },
   {
     "id": "hx497",
@@ -10430,7 +10430,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Lucas: ZnCl₂/HCl – turbidity rates.",
-    "topicExplanation": "Lucas: ZnCl₂/HCl – turbidity rates. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Lucas: ZnCl₂/HCl – turbidity rates.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "alcohols-phenols",
@@ -10438,7 +10438,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in alcohols phenols."
+    "concept": "Key concept in alcohols phenols."
   },
   {
     "id": "hx498",
@@ -10451,7 +10451,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "HVZ – α-halo acids.",
-    "topicExplanation": "HVZ – α-halo acids. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "HVZ – α-halo acids.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "aldehydes-ketones",
@@ -10459,7 +10459,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "previous_neet",
     "year": 2022,
-    "concept": "High-yield NEET concept in aldehydes ketones."
+    "concept": "Key concept in aldehydes ketones."
   },
   {
     "id": "hx499",
@@ -10472,7 +10472,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "3° amines: no carbylamine (no N–H).",
-    "topicExplanation": "3° amines: no carbylamine (no N–H). Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "3° amines: no carbylamine (no N–H).",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "amines",
@@ -10480,7 +10480,7 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in amines."
+    "concept": "Key concept in amines."
   },
   {
     "id": "hx500",
@@ -10493,7 +10493,7 @@ export const NEET_HARD_BANK = [
     ],
     "correctIndex": 0,
     "explanation": "Amino acids as zwitterions near pI.",
-    "topicExplanation": "Amino acids as zwitterions near pI. Revise this NCERT concept thoroughly — NEET often twists options around this idea.",
+    "topicExplanation": "Amino acids as zwitterions near pI.",
     "subjectId": "chemistry",
     "classId": "chem-organic",
     "chapterId": "biomolecules-chem",
@@ -10501,6 +10501,6 @@ export const NEET_HARD_BANK = [
     "difficulty": "Hard",
     "category": "practice",
     "year": null,
-    "concept": "High-yield NEET concept in biomolecules chem."
+    "concept": "Key concept in biomolecules chem."
   }
 ];

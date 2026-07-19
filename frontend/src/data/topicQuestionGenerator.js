@@ -1,5 +1,5 @@
 /**
- * Generates QUESTIONS_PER_TOPIC unique practice MCQs for every NCERT topic.
+ * Generates QUESTIONS_PER_TOPIC unique practice MCQs for every syllabus topic.
  * Deterministic (seeded by topic id). Each item has a unique stem + unique answer.
  */
 
@@ -117,105 +117,104 @@ const FACT_BANK = {
 };
 
 const ANGLE_STEMS = [
-  (t, c, n) => `Q${n}. Which statement about ${t} (${c}) is correct?`,
-  (t, c, n) => `Q${n}. NEET focus — ${t} from ${c}: pick the right option.`,
-  (t, c, n) => `Q${n}. Identify the accurate NCERT point on ${t}.`,
-  (t, c, n) => `Q${n}. In ${c}, ${t} is best matched by:`,
-  (t, c, n) => `Q${n}. Concept check (${t}): which is scientifically true?`,
-  (t, c, n) => `Q${n}. Assertion-ready: regarding ${t} in ${c}, choose correctly.`,
-  (t, c, n) => `Q${n}. Which option aligns with standard teaching of ${t}?`,
-  (t, c, n) => `Q${n}. Exception/trap alert for ${t} — the correct fact is:`,
-  (t, c, n) => `Q${n}. Application of ${t} (${c}): select the valid statement.`,
-  (t, c, n) => `Q${n}. Compare & conclude — for ${t}, which holds?`,
-  (t, c, n) => `Q${n}. Definition drill on ${t}: which wording is right?`,
-  (t, c, n) => `Q${n}. Process/order related to ${t} — correct choice?`,
-  (t, c, n) => `Q${n}. Unit/condition linked to ${t} in ${c}:`,
-  (t, c, n) => `Q${n}. PYQ-style twist on ${t}: which is acceptable?`,
-  (t, c, n) => `Q${n}. High-weightage line for ${t}:`,
-  (t, c, n) => `Q${n}. Diagram/experiment angle on ${t}:`,
-  (t, c, n) => `Q${n}. Cause–effect for ${t} — pick correctly.`,
-  (t, c, n) => `Q${n}. Memory hook for ${t} (${c}):`,
-  (t, c, n) => `Q${n}. Which is NOT false about ${t}?`,
-  (t, c, n) => `Q${n}. Final revision card — ${t}:`,
-  // Mastery expansion (100–200 range variety)
-  (t, c, n) => `Q${n}. Mastery drill: find the ONLY correct line on ${t} (${c}).`,
-  (t, c, n) => `Q${n}. Speed round — ${t}: which option would NCERT support?`,
-  (t, c, n) => `Q${n}. Eliminate traps: for ${t}, the true statement is:`,
-  (t, c, n) => `Q${n}. Deep revision of ${t} in ${c} — select accurately.`,
-  (t, c, n) => `Q${n}. Mixed Easy/Medium/Hard style on ${t}:`,
-  (t, c, n) => `Q${n}. If a NEET paper asks about ${t}, the safe answer is:`,
-  (t, c, n) => `Q${n}. Line-by-line check (${t}): which matches the book?`,
-  (t, c, n) => `Q${n}. Perfect-score practice — ${t} from ${c}:`,
-  (t, c, n) => `Q${n}. Weak-area fixer for ${t}: choose the right concept.`,
-  (t, c, n) => `Q${n}. Last-minute polish on ${t}:`,
-  (t, c, n) => `Q${n}. Assertion (A) style stem about ${t} — correct inference?`,
-  (t, c, n) => `Q${n}. Reason (R) check linked to ${t} in ${c}:`,
-  (t, c, n) => `Q${n}. Numerical/logic flavour for ${t}: which holds?`,
-  (t, c, n) => `Q${n}. Common confusion around ${t} — the clear fact is:`,
-  (t, c, n) => `Q${n}. End-of-chapter style item on ${t}:`,
-  (t, c, n) => `Q${n}. Spaced-repetition card ${n} for ${t}:`,
-  (t, c, n) => `Q${n}. Full-syllabus connector: ${t} ↔ ${c} — correct link?`,
-  (t, c, n) => `Q${n}. Exam hall simulation — ${t}:`,
-  (t, c, n) => `Q${n}. Precision wording test for ${t}:`,
-  (t, c, n) => `Q${n}. Become perfect set — item on ${t}:`,
+  (t, c, n) => `Q${n}. Which statement about ${t} is correct?`,
+  (t, c, n) => `Q${n}. In the chapter ${c}, which fact about ${t} is true?`,
+  (t, c, n) => `Q${n}. What best describes the concept of ${t}?`,
+  (t, c, n) => `Q${n}. Regarding ${t}, which option is scientifically accurate?`,
+  (t, c, n) => `Q${n}. Concept check on ${t}: which statement holds?`,
+  (t, c, n) => `Q${n}. Which definition of ${t} is correct?`,
+  (t, c, n) => `Q${n}. For ${t} in ${c}, select the valid statement.`,
+  (t, c, n) => `Q${n}. Which option correctly explains ${t}?`,
+  (t, c, n) => `Q${n}. Application of ${t}: which statement is valid?`,
+  (t, c, n) => `Q${n}. Compare carefully — which is true for ${t}?`,
+  (t, c, n) => `Q${n}. Which wording correctly defines ${t}?`,
+  (t, c, n) => `Q${n}. About the process linked to ${t}, which is correct?`,
+  (t, c, n) => `Q${n}. Which condition or rule applies to ${t}?`,
+  (t, c, n) => `Q${n}. Which statement correctly relates to ${t}?`,
+  (t, c, n) => `Q${n}. Key idea of ${t}: which option is right?`,
+  (t, c, n) => `Q${n}. In an experiment or diagram about ${t}, which is true?`,
+  (t, c, n) => `Q${n}. Cause and effect in ${t}: pick the correct link.`,
+  (t, c, n) => `Q${n}. Which fact about ${t} (${c}) is accurate?`,
+  (t, c, n) => `Q${n}. Which of the following is true for ${t}?`,
+  (t, c, n) => `Q${n}. Core concept — ${t}: choose correctly.`,
+  (t, c, n) => `Q${n}. Which is the only correct statement on ${t}?`,
+  (t, c, n) => `Q${n}. For ${t}, which scientific statement is right?`,
+  (t, c, n) => `Q${n}. Eliminate the wrong ideas: the true statement on ${t} is:`,
+  (t, c, n) => `Q${n}. Deep concept of ${t} in ${c} — select accurately.`,
+  (t, c, n) => `Q${n}. Mixed difficulty item on ${t}: which holds?`,
+  (t, c, n) => `Q${n}. If asked about ${t}, the correct answer is:`,
+  (t, c, n) => `Q${n}. Which statement correctly captures ${t}?`,
+  (t, c, n) => `Q${n}. Practice on ${t} from ${c}: choose the right concept.`,
+  (t, c, n) => `Q${n}. Which option shows a clear understanding of ${t}?`,
+  (t, c, n) => `Q${n}. Quick concept check — ${t}:`,
+  (t, c, n) => `Q${n}. Assertion-style: which inference about ${t} is correct?`,
+  (t, c, n) => `Q${n}. Reason check for ${t} in ${c}: which is valid?`,
+  (t, c, n) => `Q${n}. Logic for ${t}: which statement holds?`,
+  (t, c, n) => `Q${n}. Common confusion on ${t} — the clear fact is:`,
+  (t, c, n) => `Q${n}. End-of-chapter idea on ${t}: which is correct?`,
+  (t, c, n) => `Q${n}. Concept card ${n} for ${t}: pick the right option.`,
+  (t, c, n) => `Q${n}. How does ${t} connect with ${c}? Choose correctly.`,
+  (t, c, n) => `Q${n}. Focused practice — ${t}: which is true?`,
+  (t, c, n) => `Q${n}. Precise concept of ${t}: which wording is right?`,
+  (t, c, n) => `Q${n}. Mastery item on ${t}: select the correct statement.`,
 ];
 
 const CORRECT_PATTERNS = [
-  (t, c) => `${t} is explained in NCERT ${c} with clear definitions and examples.`,
-  (t, c) => `For ${t}, revise conditions, exceptions and linked examples from ${c}.`,
-  (t, c) => `${t} connects theory and application as presented under ${c}.`,
-  (t, c) => `Standard NCERT framing of ${t} in ${c} must be used to choose the answer.`,
-  (t, c) => `${t}: terminology and limiting cases from ${c} are exam-critical.`,
-  (t, c) => `Correct approach to ${t} avoids mixing unrelated nearby topics in ${c}.`,
-  (t, c) => `${c} treats ${t} as a high-yield idea — master the core statement.`,
-  (t, c) => `In NEET practice, ${t} is scored by matching NCERT lines from ${c}.`,
-  (t, c) => `${t} has cause–effect relations spelled out in ${c}; choose that framing.`,
-  (t, c) => `Accurate recall of ${t} requires diagrams/tables in ${c} where given.`,
-  (t, c) => `${t} should be revised with PYQ patterns for ${c}.`,
-  (t, c) => `${t} follows the NCERT sequence and wording in ${c}.`,
-  (t, c) => `${t} is correctly described only by the NCERT-consistent option for ${c}.`,
-  (t, c) => `For ${t}, link definitions → process → result as in ${c}.`,
-  (t, c) => `${t} is not independent of the chapter context of ${c}.`,
-  (t, c) => `${t} is a core concept students must not skip in ${c}.`,
-  (t, c) => `For ${t}, apply units, signs and conditions carefully from ${c}.`,
-  (t, c) => `The valid statement for ${t} matches NCERT ${c} exactly.`,
+  (t, c) => `${t} has a clear scientific definition and role within ${c}.`,
+  (t, c) => `For ${t}, the main rule, conditions and exceptions all matter in ${c}.`,
+  (t, c) => `${t} links theory with examples as taught under ${c}.`,
+  (t, c) => `A correct view of ${t} uses precise terms from ${c}.`,
+  (t, c) => `${t}: know definitions, limiting cases and typical examples from ${c}.`,
+  (t, c) => `Understanding ${t} means not mixing it with unrelated nearby topics in ${c}.`,
+  (t, c) => `${t} is a core idea in ${c} and should be learned with its main statement.`,
+  (t, c) => `${t} is judged by whether the scientific statement from ${c} is applied correctly.`,
+  (t, c) => `${t} has cause–effect links that follow from the ideas in ${c}.`,
+  (t, c) => `Correct recall of ${t} includes diagrams or tables when they appear in ${c}.`,
+  (t, c) => `${t} should be understood through its principles and examples in ${c}.`,
+  (t, c) => `${t} follows the standard sequence of ideas presented in ${c}.`,
+  (t, c) => `The correct description of ${t} matches the scientific concept used in ${c}.`,
+  (t, c) => `For ${t}, connect definition → process → result as done in ${c}.`,
+  (t, c) => `${t} must be studied in the chapter context of ${c}.`,
+  (t, c) => `${t} is an important concept in ${c} and should not be skipped.`,
+  (t, c) => `For ${t}, apply units, signs and conditions carefully as in ${c}.`,
+  (t, c) => `The valid statement for ${t} matches the accepted science in ${c}.`,
   (t, c) => `Exceptions around ${t} are as important as the main rule in ${c}.`,
-  (t, c) => `Mastering ${t} means fluent use of ${c} examples under timed practice.`,
-  (t, c) => `After enough drills, ${t} in ${c} should feel automatic and error-free.`,
-  (t, c) => `Write one clean NCERT line for ${t} before looking at options in ${c}.`,
-  (t, c) => `Spaced review of ${t} beats cramming — stick to ${c} language.`,
-  (t, c) => `If an option invents new facts about ${t}, reject it; trust ${c}.`,
-  (t, c) => `Map ${t} to at least one worked example from ${c}.`,
-  (t, c) => `Know both the definition and the “why” behind ${t} in ${c}.`,
-  (t, c) => `Recognise ${t} keywords instantly as used in ${c}.`,
-  (t, c) => `Prefer precise NCERT terms for ${t} over vague everyday words in ${c}.`,
-  (t, c) => `Connect ${t} to neighbouring ideas in ${c} without mixing them up.`,
-  (t, c) => `Re-solve ${t} questions until mistakes disappear for ${c}.`,
-  (t, c) => `You are exam-ready on ${t} only when wrong options feel obviously wrong in ${c}.`,
-  (t, c) => `After each ${t} miss, rewrite the correct NCERT point from ${c}.`,
-  (t, c) => `${t} becomes easy when conditions and exceptions from ${c} are memorised.`,
-  (t, c) => `Aim for near-perfect accuracy on mixed quizzes covering ${t} in ${c}.`,
-  (t, c) => `Treat every ${t} stem as a chance to quote ${c} accurately.`,
-  (t, c) => `The same ${t} concept must yield the same answer across rephrasings in ${c}.`,
-  (t, c) => `If confused on ${t}, return to the first NCERT paragraph in ${c}.`,
-  (t, c) => `Do not guess — derive the ${t} answer from ${c} logic.`,
-  (t, c) => `Long practice sets on ${t} build stamina for full NEET papers from ${c}.`,
-  (t, c) => `Finishing mastery practice on ${t} locks the chapter ${c}.`,
+  (t, c) => `Mastering ${t} means using ${c} examples fluently.`,
+  (t, c) => `With practice, ${t} in ${c} becomes clear and consistent.`,
+  (t, c) => `State one clean scientific line for ${t} before choosing among options in ${c}.`,
+  (t, c) => `Regular review of ${t} works better than cramming vague wording from ${c}.`,
+  (t, c) => `If an option invents new facts about ${t}, reject it and stay with ${c} logic.`,
+  (t, c) => `Link ${t} to at least one worked example from ${c}.`,
+  (t, c) => `Know both the definition and the reason behind ${t} in ${c}.`,
+  (t, c) => `Recognise ${t} keywords exactly as used in ${c}.`,
+  (t, c) => `Prefer precise scientific terms for ${t} over vague everyday words in ${c}.`,
+  (t, c) => `Connect ${t} to related ideas in ${c} without mixing them up.`,
+  (t, c) => `Revisit ${t} until the correct idea from ${c} is automatic.`,
+  (t, c) => `You understand ${t} when wrong options about ${c} feel obviously wrong.`,
+  (t, c) => `After a miss on ${t}, rewrite the correct concept from ${c}.`,
+  (t, c) => `${t} becomes easier when conditions and exceptions from ${c} are clear.`,
+  (t, c) => `Aim for accurate answers on mixed questions covering ${t} in ${c}.`,
+  (t, c) => `Treat every ${t} question as a check of the core idea in ${c}.`,
+  (t, c) => `The same ${t} concept must give the same answer when rephrased in ${c}.`,
+  (t, c) => `If confused on ${t}, return to the basic definition in ${c}.`,
+  (t, c) => `Derive the ${t} answer from the logic of ${c}, do not guess.`,
+  (t, c) => `Practice on ${t} builds strong understanding of ${c}.`,
+  (t, c) => `Solid understanding of ${t} completes the key ideas of ${c}.`,
 ];
 
 const WRONG_PATTERNS = [
-  (t, c) => `${t} is completely removed from NCERT ${c}.`,
-  (t, c) => `${t} never appears in NEET and has no definitions in ${c}.`,
-  (t, c) => `${t} violates all basic laws and is unrelated to ${c}.`,
+  (t, c) => `${t} has no place in the science of ${c}.`,
+  (t, c) => `${t} has no definition and never appears in ${c}.`,
+  (t, c) => `${t} violates basic laws and is unrelated to ${c}.`,
   (t, c) => `${t} occurs only at absolute zero and is absent from ${c}.`,
   (t, c) => `${t} is identical to every other topic in ${c} with no distinctions.`,
-  (t, c) => `${t} requires infinite energy in every case according to ${c}.`,
+  (t, c) => `${t} requires infinite energy in every case in ${c}.`,
   (t, c) => `${t} is measured only in candela and ignored in ${c}.`,
   (t, c) => `${t} applies exclusively to non-living systems outside ${c}.`,
   (t, c) => `${t} has no conditions, units or exceptions in ${c}.`,
   (t, c) => `${t} was discarded by modern science and by ${c}.`,
   (t, c) => `${t} contradicts every teaching point in ${c}.`,
-  (t, c) => `${t} equals the opposite of every NCERT line in ${c}.`,
+  (t, c) => `${t} is the opposite of every correct idea in ${c}.`,
   (t, c) => `${c} treats ${t} as optional trivia that can be skipped.`,
   (t, c) => `${t} has no stable rule in ${c}, so any answer is fine.`,
   (t, c) => `${c} contradicts itself on ${t}, so options do not matter.`,
@@ -223,7 +222,7 @@ const WRONG_PATTERNS = [
   (t, c) => `${t} is independent of all examples given in ${c}.`,
   (t, c) => `${t} is never linked to diagrams or tables in ${c}.`,
   (t, c) => `${t} is only a memorisation trick with no science in ${c}.`,
-  (t, c) => `${t} should be ignored while revising ${c} for NEET.`,
+  (t, c) => `${t} should be ignored while studying ${c}.`,
 ];
 
 function hashString(str) {
@@ -260,10 +259,10 @@ function buildOptions(rng, correct, distractors) {
     if (o && !unique.includes(o)) unique.push(o);
   }
   const fillers = [
-    "This statement is not supported by NCERT.",
-    "This mixes unrelated concepts incorrectly.",
+    "This statement mixes unrelated concepts incorrectly.",
     "This reverses the actual cause and effect.",
     "This ignores standard definitions and conditions.",
+    "This contradicts the scientifically accepted idea.",
   ];
   let fi = 0;
   while (unique.length < 4 && fi < fillers.length) {
@@ -291,7 +290,7 @@ export function normalizeQuestionKey(text) {
  */
 export function generateQuestionsForTopic(meta) {
   const { subjectId, classId, chapterId, chapterName, topicId, topicName } = meta;
-  const seed = hashString(`${subjectId}|${classId}|${chapterId}|${topicId}|v5`);
+  const seed = hashString(`${subjectId}|${classId}|${chapterId}|${topicId}|v6`);
   const rng = mulberry32(seed);
   const facts = FACT_BANK[topicId] || [];
   const questions = [];
@@ -310,13 +309,13 @@ export function generateQuestionsForTopic(meta) {
       correct = c;
       distractors = [...d];
       text = ANGLE_STEMS[i % ANGLE_STEMS.length](topicName, chapterName, n);
-      explanation = `NCERT-aligned fact for ${topicName}: ${c}`;
+      explanation = `Concept fact for ${topicName}: ${c}`;
     } else {
       text = ANGLE_STEMS[i % ANGLE_STEMS.length](topicName, chapterName, n);
       correct = CORRECT_PATTERNS[i % CORRECT_PATTERNS.length](topicName, chapterName);
       const baseWrong = WRONG_PATTERNS.map((fn) => fn(topicName, chapterName));
       distractors = shuffleInPlace(rng, [...baseWrong]).slice(0, 3);
-      explanation = `Revise ${topicName} in ${chapterName}. Choose the option that matches NCERT.`;
+      explanation = `Revise the concept of ${topicName} in ${chapterName}. Choose the scientifically correct option.`;
     }
 
     // Force unique stems (question number already makes ANGLE_STEMS unique)
@@ -337,7 +336,7 @@ export function generateQuestionsForTopic(meta) {
       correct = CORRECT_PATTERNS[(i + cAttempt) % CORRECT_PATTERNS.length](topicName, chapterName);
       correctKey = normalizeQuestionKey(correct);
       if (usedCorrects.has(correctKey)) {
-        correct = `In ${chapterName}, the NCERT-consistent understanding of ${topicName} is the right choice for this question.`;
+        correct = `In ${chapterName}, the scientifically correct understanding of ${topicName} is the right choice for this question.`;
         correctKey = normalizeQuestionKey(correct) + `:${n}:${cAttempt}`;
       }
     }
@@ -405,7 +404,7 @@ export function generateQuestionsForTopic(meta) {
 const cache = new Map();
 
 export function getGeneratedForTopic(meta) {
-  const key = `${meta.subjectId}|${meta.classId}|${meta.chapterId}|${meta.topicId}|v5`;
+  const key = `${meta.subjectId}|${meta.classId}|${meta.chapterId}|${meta.topicId}|v6`;
   if (!cache.has(key)) {
     cache.set(key, generateQuestionsForTopic(meta));
   }
