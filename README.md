@@ -10,11 +10,12 @@ Upload / open this folder as the Git repository root:
 
 ```
 neet prep ai/
-├── README.md          ← you are here
+├── README.md
+├── package.json       ← root scripts (for Vercel)
+├── vercel.json        ← Vercel builds frontend/ automatically
 ├── .gitignore
-└── frontend/          ← Vite + React app (set this as Vercel Root Directory)
+└── frontend/          ← Vite + React app
     ├── package.json
-    ├── vercel.json
     └── src/
 ```
 
@@ -51,11 +52,11 @@ If this folder is already a git repo linked to GitHub, commit your latest change
 1. Go to [https://vercel.com](https://vercel.com) and sign in with GitHub.
 2. **Add New Project** → import your `NEET-PREP` repository.
 3. Configure:
-   - **Root Directory:** `frontend` (click Edit → select `frontend`)
-   - **Framework Preset:** Vite (auto-detected)
-   - **Build Command:** `npm run build`
-   - **Output Directory:** `dist`
-   - **Install Command:** `npm install`
+   - **Root Directory:** leave as `.` (repository root) — `vercel.json` already builds `frontend/`
+   - Or set Root Directory to `frontend` if you prefer
+   - **Framework Preset:** Vite
+   - **Build Command:** auto from `vercel.json`
+   - **Output Directory:** auto from `vercel.json` (`frontend/dist`)
 4. Leave Environment Variables empty for now (no real API keys required).
 5. Click **Deploy**.
 
